@@ -18,5 +18,22 @@ OPERATIONS ON SETS ---> ---> --->
 ![[Pasted image 20261202183727.png|1121]]
 
 
-HOME WORK:
+HOME WORK ---> ---> --->
 ![[Pasted image 20261202185551.png]]
+
+---> ---> --->---> ---> --->---> ---> --->---> ---> --->---> ---> --->---> ---> --->---> ---> --->---> ---> --->---> ---> --->---> ---> --->
+
+Formula ---> ---> --->
+![[Pasted image 20261203172713.png|822]]
+
+Proving ---> ---> --->
+![[Pasted image 20261203175716.png|475]]  ![[Pasted image 20261203180235.png|964]]
+
+QUES---> ---> --->
+![[Pasted image 20261203182630.png]]
+
+![[Pasted image 20261203184311.png]]
+
+x belongs to Au(B-A)
+x belongs to A or x belongs to B-A
+x belongs to A or x belongs to B and x does not belongs to A 
