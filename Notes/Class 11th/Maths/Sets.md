@@ -30,10 +30,6 @@ Proving ---> ---> --->
 ![[Pasted image 20261203175716.png|475]]  ![[Pasted image 20261203180235.png|964]]
 
 QUES---> ---> --->
-![[Pasted image 20261203182630.png]]
+![[Pasted image 20261203182630.png|434]]
 
-![[Pasted image 20261203184311.png]]
-
-x belongs to Au(B-A)
-x belongs to A or x belongs to B-A
-x belongs to A or x belongs to B and x does not belongs to A 
+# ---> ---> --->---> ---> --->---> ---> --->---> ---> --->---> ---> --->---> ---> --->---> ---> --->---> ---> ---> ---> 
