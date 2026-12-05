@@ -8,7 +8,7 @@
 
 5. ~~complete mit "what your semester missed course" before 11th and 1st dec~~ (Done 10/10!)
 
-6. C/C++ revision with video for DSA (~~C Done!~~ — C++ revision left)
+6. ~~C/C++ revision with video for DSA~~ (Done)
 
 7. Record demo video for CodeSync (tomorrow)
 
