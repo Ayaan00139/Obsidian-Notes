@@ -40,7 +40,7 @@
 
 ![[Pasted image 20261206053931.png|660]] 
 
-# 3: Conditionals :
+# 3: Conditionals : IF/ELSE
 #### we can use the syntax which is in second image which is useful cause the length variable's scope is only till the if condition
 ![[Pasted image 20261206060342.png|588]]  ![[Pasted image 20261206061042.png|835]]
 
@@ -53,13 +53,39 @@
 ###    ==🔴A Crazy Good Shortcut==  : But is advised not to use this 
 ![[Pasted image 20261206064151.png|442]]
 
-# 5: Structs:
+# 5: Structs: A custom data type that groups related fields (variables) together — _what something has_.
 ![[Pasted image 20261206065234.png|459]]  ![[Pasted image 20261206065255.png|490]] ![[Pasted image 20261206065537.png|461]]
 
 ### Anonymous Structs: ==🔴Should Avoid==
 ![[Pasted image 20261206065644.png|642]]   ![[Pasted image 20261206065717.png|695]]
 
 ### Embedded Structs: Basically Inheritance but not truly cause go is not a oop lang so its not the work but basically the same lvl of working
-![[Pasted image 20261206065846.png|649]]
+![[Pasted image 20261206065846.png|701]]   ![[Pasted image 20261207001038.png|507]]
+
+### Methods Of Structs: func (r rect) area () int{} is how we create a method
+![[Pasted image 20261207001415.png|489]]                              ![[Pasted image 20261207002946.png|609]]
+
+## ==🔴IMP!!!:==
+![[Pasted image 20261207003457.png|513]]      ![[Pasted image 20261207003438.png|892]]
+
+# 6: Interfaces: A contract listing a set of method signatures — _what something can do_ (any struct that implements those methods automatically satisfies it). ==🔴The Second image is a really good example of interfaces== 
+###### great to me in go interfaces are implemented implicitly and what that means is when we have a type like in our last example we had the rectangle type that implemented the shape interface we never had to explicitly write anywhere on the rectangle struct that it was intended to implement the shape interface because it satisfied all the requirements of the shape interface it just kind of automatically implemented it and that's fairly unique to go in a language like Java we might have to write something like this um we could take a look at
+![[Pasted image 20261207005510.png|450]]   ![[Pasted image 20261207013154.png|842]]
+
+# Multiple Interfaces:
+A single struct can satisfy multiple interfaces at once — having extra methods never breaks an interface.
+- If Interface A (`expense`) requires `cost()` and Interface B (`printer`) requires `print()`, a struct with both `cost()` and `print()` satisfies **both** `expense` and `printer`.
+- A function like `func test(e expense, p printer)` can take two different structs, or the **same** struct passed for both arguments if it implements both interfaces.
+- And then to call the function of the interface that is in this case test we will call it by test(e,e) cause the `email` struct (`e`) implements **both** `cost()` (so it qualifies as an `expense`) and `print()` (so it qualifies as a `printer`).
+![[Pasted image 20261207015619.png|609]]  ![[Pasted image 20261207023526.png]] 
+
+
+
+
+
+
+
+
+
 
 
