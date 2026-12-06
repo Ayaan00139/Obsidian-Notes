@@ -11,10 +11,14 @@
             "id": "8db717e8a9c09daa",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Notes/Golang/GOLANG.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "GOLANG"
             }
           }
         ]
@@ -186,17 +190,18 @@
   },
   "active": "8db717e8a9c09daa",
   "lastOpenFiles": [
+    "Pasted image 20261206065846.png",
+    "Pasted image 20261206065717.png",
+    "Pasted image 20261206065644.png",
+    "Pasted image 20261206065537.png",
+    "Pasted image 20261206065255.png",
+    "Pasted image 20261206065234.png",
     "Notes/GO/GOLANG.md",
     "Notes/Golang/Images/Pasted image 20261206064151.png",
     "Notes/Golang/Images/Pasted image 20261206064036.png",
     "Notes/Golang/Images/Pasted image 20261206063634.png",
     "Notes/Golang/Images/Pasted image 20261206063547.png",
     "Notes/Golang/Images/Pasted image 20261206062410.png",
-    "Notes/Golang/Images/Pasted image 20261206062409.png",
-    "Notes/Golang/Images/Pasted image 20261206062245.png",
-    "Notes/Golang/Images/Pasted image 20261206061924.png",
-    "Notes/Golang/Images/Pasted image 20261206061653.png",
-    "Notes/Golang/Images/Pasted image 20261206061543.png",
     "Notes/Golang/GOLANG.md",
     "Notes/Golang/Images",
     "Notes/Golang",

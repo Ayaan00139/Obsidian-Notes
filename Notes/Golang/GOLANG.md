@@ -50,8 +50,16 @@
 #### Multiple Return Values                                                                                      In here the `_` is not just a name but is the variable that is literally ignored by the compiler
 ![[Pasted image 20261206063547.png|570]]                     ![[Pasted image 20261206063634.png|720]]
 
-###    ==🔴A Crazy Good Shortcut== 
-![[Pasted image 20261206064151.png|552]]
+###    ==🔴A Crazy Good Shortcut==  : But is advised not to use this 
+![[Pasted image 20261206064151.png|442]]
 
+# 5: Structs:
+![[Pasted image 20261206065234.png|459]]  ![[Pasted image 20261206065255.png|490]] ![[Pasted image 20261206065537.png|461]]
+
+### Anonymous Structs: ==🔴Should Avoid==
+![[Pasted image 20261206065644.png|642]]   ![[Pasted image 20261206065717.png|695]]
+
+### Embedded Structs: Basically Inheritance but not truly cause go is not a oop lang so its not the work but basically the same lvl of working
+![[Pasted image 20261206065846.png|649]]
 
 
