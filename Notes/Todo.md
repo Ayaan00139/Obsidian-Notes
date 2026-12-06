@@ -15,8 +15,7 @@
 8. ~~Read C++ notes~~ (Done)
 
 9. learn Golang (Dec 5 – Dec 25: max intensity Go + Class 11th; Dec 25 – Jan 15: lower intensity Go)
-   - freeCodeCamp Go basics
-   - Coders Gyan Go REST API backend (guided project #1)
+   - freeCodeCamp Go basics + backend project (guided project #1 — currently at `1:27:55 / 9:32:46`, Ch 4 Structs)
    - Tiago Taquelim Go + Docker + K8s microservices cloud (guided project #2)
 
 10. DSA & Go/Cloud Projects (Dec 25 – April)
