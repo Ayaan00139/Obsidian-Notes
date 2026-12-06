@@ -10,9 +10,9 @@
 
 6. ~~C/C++ revision with video for DSA~~ (Done)
 
-7. Record demo video for CodeSync (tomorrow)
+7. ~~Record demo video for CodeSync~~ (Done)
 
-8. Read C++ notes (tomorrow)
+8. ~~Read C++ notes~~ (Done)
 
 9. learn Golang (Dec 5 – Dec 25: max intensity Go + Class 11th; Dec 25 – Jan 15: lower intensity Go)
    - freeCodeCamp Go basics
