@@ -74,9 +74,9 @@
 
 # 6: Interfaces: A contract listing a set of method signatures — _what something can do_ (any struct that implements those methods automatically satisfies it). ==🔴The Second image is a really good example of interfaces== 
 ###### great to me in go interfaces are implemented implicitly and what that means is when we have a type like in our last example we had the rectangle type that implemented the shape interface we never had to explicitly write anywhere on the rectangle struct that it was intended to implement the shape interface because it satisfied all the requirements of the shape interface it just kind of automatically implemented it and that's fairly unique to go in a language like Java we might have to write something like this um we could take a look at
-![[Pasted image 20261207005510.png|450]]   ![[Pasted image 20261207013154.png|842]]
+![[Pasted image 20261207005510.png|373]]   ![[Pasted image 20261207013154.png|698]]
 
-# Multiple Interfaces:
+## Multiple Interfaces:
 A single struct can satisfy multiple interfaces at once — having extra methods never breaks an interface.
 - If Interface A (`expense`) requires `cost()` and Interface B (`printer`) requires `print()`, a struct with both `cost()` and `print()` satisfies **both** `expense` and `printer`.
 - A function like `func test(e expense, p printer)` can take two different structs, or the **same** struct passed for both arguments if it implements both interfaces.
@@ -131,3 +131,51 @@ grid := make([]int, n) // runtime size n
 
 ### Append:                                                                                                                       Range: Like in python to iterate over value in a slice
 ![[Pasted image 20261207070434.png|637]]     ![[Pasted image 20261207072252.png|603]]
+
+# 10: **Maps == Dicts**:
+![[Pasted image 20261208005200.png|609]]     ![[Pasted image 20261208010632.png|609]]
+
+### **Mutations/Accessing Dicts**:
+![[Pasted image 20261208013425.png|414]]     
+
+## ==🔴**IMPPPPPP**== :
+- **Map keys** must be comparable (`==`). **No** slices, maps, or functions.
+- **Nested map (`map[string]map[string]int`)** = annoying, because you have to `make()` the inner map every time before writing or it panics.
+- **Struct key (`map[Key]int`)** = clean, one-liner:
+![[Pasted image 20261208024447.png|483]]  ![[Pasted image 20261208024728.png|457]]   ![[Pasted image 20261208024913.png|492]]
+
+# 11: Advance Functions:
+![[Pasted image 20261208035947.png|559]]
+![[Pasted image 20261208035638.png|556]]  ![[Pasted image 20261208035714.png|686]]
+
+### Defer:
+- **`defer`** schedules a function call to run **right before the surrounding function returns** (even on early returns).
+- **Main use:** cleanup (`file.Close()`, `conn.Close()`, `mu.Unlock()`) right next to where you open it.
+- **Order:** **LIFO** (Last-In, First-Out) — last `defer` runs first.
+ ![[Pasted image 20261208041556.png|575]]         ![[Pasted image 20261208041536.png|823]]
+
+### Closures:
+- A **closure** is a function that **captures variables from its outer scope** (if it doesn't use any outer variables, it's just a normal function).
+- The **returned function** is the closure; the outer variable (`count` / `doc`) is the **captured variable** it keeps alive across calls.
+- Each call to the outer function creates a **separate** copy of that captured variable.
+```go  
+func counter() func() int {  
+count := 0 // captured variable  
+return func() int { // closure  
+count++  
+return count  
+}  
+}  
+```
+![[Pasted image 20261208042159.png|876]]    ![[Pasted image 20261208042457.png|561]]          
+
+
+# 12: **Pointers**:
+- **`*T`**: pointer type (holds memory address of a `T`). Zero value is `nil` (dereferencing `nil` panics).
+- **`&x`**: get address of `x`.
+- **`*p`**: dereference `p` (read/write the value at that address).
+- **No pointer arithmetic** (`p++` is illegal in Go).
+- **Pointer receivers** (`func (u *User) ...`): use when a method needs to **mutate** the struct (or avoid copying a big struct).
+- x := 10              p := &x  // *int pointing to x            *p = 20  // x is now 20
+
+![[Pasted image 20261208043854.png|629]]  ![[Pasted image 20261208044713.png|507]]
