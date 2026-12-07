@@ -1,9 +1,10 @@
 # Study Sessions
 
-## 2026-12-07
-- **Studied:** `~7h`
-- **What I did:** freeCodeCamp Go Basics (`1:27:55` → `3:40:00`) + Go calculator & matrix multiplication practice
-
 ## 2026-12-06
 - **Studied:** `~5h`
 - **What I did:** C++ notes, CodeSync video, freeCodeCamp Go Basics (`0:00:00` → `1:27:55`)
+
+
+## 2026-12-07
+- **Studied:** `~7h`
+- **What I did:** freeCodeCamp Go Basics (`1:27:55` → `3:40:00`) + Go calculator & matrix multiplication practice
