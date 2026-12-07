@@ -1,3 +1,5 @@
+# For Revision- https://youtu.be/8uiZC0l4Ajw?si=iI62yRa1z77iFrUL
+
 # 1: String
 ### fmt.Println leave a line at the end, Printf formats the string means we can do operations like %v and %T and Print is raw
 ![[Pasted image 20261206045434.png|615]]         ![[Pasted image 20261206045540.png|293]]        ![[Pasted image 20261206045550.png|444]]
@@ -20,11 +22,13 @@
 
 ### Sprintf:  `fmt.Sprintf` formats the string just like `Printf`, but **returns it as a `string`** instead of printing it:
 
-![[Pasted image 20261206055907.png|576]]
+![[Pasted image 20261206055907.png|730]]           ![[Pasted image 20261207050247.png|501]]
 
 
 # 2: DataTypes
 ##### unint: is just ints with only positive numbers, float is normal, also the number after the the datatypes are just their size/room in bits. Rune is one character of a string. If for eg we make a variable of data type int, uint it will by default alias to the int32 or int 64 datatype depending on the cpu architecture
+- `rune` is an alias for **`int32`** (a Unicode code point — which is why it can hold emojis, not just ASCII).
+- `byte` is an alias for **`uint8`** (0–255).
 ![[Pasted image 20261206051455.png|386]]  ![[Pasted image 20261206052325.png|531]] ![[Pasted image 20261206052518.png|388]]
 
 ### we can declare like this too-> 
@@ -77,15 +81,53 @@ A single struct can satisfy multiple interfaces at once — having extra methods
 - If Interface A (`expense`) requires `cost()` and Interface B (`printer`) requires `print()`, a struct with both `cost()` and `print()` satisfies **both** `expense` and `printer`.
 - A function like `func test(e expense, p printer)` can take two different structs, or the **same** struct passed for both arguments if it implements both interfaces.
 - And then to call the function of the interface that is in this case test we will call it by test(e,e) cause the `email` struct (`e`) implements **both** `cost()` (so it qualifies as an `expense`) and `print()` (so it qualifies as a `printer`).
-![[Pasted image 20261207015619.png|609]]  ![[Pasted image 20261207023526.png]] 
+![[Pasted image 20261207015619.png|565]]     ![[Pasted image 20261207023526.png|814]] 
+                 ![[Pasted image 20261207033937.png]]
 
+### Type Assertions:  
+Unwraps an interface value back into its underlying concrete struct type at runtime so you can access struct-specific fields or handle a specific type differently.
+- Syntax: `val, ok := iface.(ConcreteType)` (`ok` is `true` if it matches, `false` if not).
 
+![[Pasted image 20261207031344.png|592]]  ![[Pasted image 20261207031353.png|796]]
 
+# 7: Error Handling:
+Go has no `try/catch`. Errors are just **values** returned from functions using the built-in `error` interface (`Error() string`).
 
+- Functions return `(result, error)`.
+- `nil` means no error; anything else means an error happened.
+- You must explicitly check `if err != nil` right after calling a function.
+- `err` only catches errors that a function explicitly returns — unexpected crashes (divide by zero, nil pointer) are **panics** and still crash the program.
 
+![[Pasted image 20261207040124.png|493]]   ![[Pasted image 20261207040336.png|856]]
 
+### Creating Our Own Error:
+Since `error` is just an interface (`Error() string`), any struct with an `Error() string` method automatically satisfies `error` and can be returned as one.
+- Useful when you want to attach extra data (like `name`, status codes, etc.) to an error instead of just a plain string.
+- Second Image just uses the same interface thingy in simpler ways and just to return a string as a error......
 
+![[Pasted image 20261207050845.png]]   ![[Pasted image 20261207051207.png|557]]
 
+# 8: Loops: For Loops In Go can omit any section, and every section is optional
 
+![[Pasted image 20261207052750.png|415]] ![[Pasted image 20261207052822.png|528]]  ![[Pasted image 20261207052905.png|485]]
 
+# 9: **Slices**:
+A dynamically-sized, flexible view into an underlying array — **unlike arrays, slices can grow and shrink at runtime**.
+- Arrays have a fixed size (`[3]int`), while slices have no fixed size (`[]int`).
+- Built on top of arrays under the hood.
+- Use `make([]int, length)` to create a slice with a runtime size, and `append(slice, val)` to add elements.
+```go  
+nums := []int{1, 2, 3}  
+nums = append(nums, 4) // [1 2 3 4]  
+  
+grid := make([]int, n) // runtime size n  
+```
 
+![[Pasted image 20261207061130.png|499]]   ![[Pasted image 20261207061207.png|494]]    ![[Pasted image 20261207054708.png|425]]
+![[Pasted image 20261207064442.png|504]]
+
+### Variadic Function:                                                                                              Spread Operators:
+![[Pasted image 20261207070045.png|605]]      ![[Pasted image 20261207070119.png|807]]
+
+### Append:                                                                                                                       Range: Like in python to iterate over value in a slice
+![[Pasted image 20261207070434.png|637]]     ![[Pasted image 20261207072252.png|603]]
