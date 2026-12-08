@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Golang/GOLANG.md",
+                "file": "Notes/Sessions.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "GOLANG"
+              "title": "Sessions"
             }
           }
         ]
@@ -190,6 +190,7 @@
   },
   "active": "8db717e8a9c09daa",
   "lastOpenFiles": [
+    "Notes/Golang/GOLANG.md",
     "Notes/Golang/Images/Pasted image 20261208053407.png",
     "Pasted image 20261208053407.png",
     "Notes/Golang/Images/Pasted image 20261208044713.png",
@@ -200,9 +201,7 @@
     "Notes/Golang/Images/Pasted image 20261208041536.png",
     "Notes/Golang/Images/Pasted image 20261208035947.png",
     "Notes/Golang/Images/Pasted image 20261208035714.png",
-    "Notes/Golang/Images/Pasted image 20261208035638.png",
     "file:/home/ayaan/README.md",
-    "Notes/Golang/GOLANG.md",
     "Notes/Go_Map_Key_Types.md",
     "Notes/Sessions.md",
     "Notes/GO/GOLANG.md",

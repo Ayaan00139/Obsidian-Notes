@@ -15,7 +15,7 @@
 8. ~~Read C++ notes~~ (Done)
 
 9. learn Golang (Dec 5 – Dec 25: max intensity Go + Class 11th; Dec 25 – Jan 15: lower intensity Go)
-   - freeCodeCamp Go basics + backend project (guided project #1 — `5:23:00 / 9:32:46`, Ch 12+ Packages/Concurrency)
+   - freeCodeCamp Go basics + backend project (guided project #1 — `5:30:00 / 9:32:46`, Ch 13 start)
    - Tiago Taquelim Go + Docker + K8s microservices cloud (guided project #2)
    - Build Redis from scratch in Go (systems & concurrency practice)
    - Build original Go/Cloud project (final centerpiece)
