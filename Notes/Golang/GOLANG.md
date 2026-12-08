@@ -178,3 +178,32 @@ return count
 - x := 10              p := &x  // *int pointing to x            *p = 20  // x is now 20
 
 ![[Pasted image 20261208043854.png|629]]  ![[Pasted image 20261208044713.png|507]]
+
+
+# 13: **Go Routes:**
+A **goroutine** is a lightweight thread managed by Go (you can spawn thousands of them cheaply).
+- Put `go` in front of any function call to run it **concurrently** in the background.
+- **Gotcha:** if `main()` finishes, the program exits immediately and kills all running goroutines.
+```go
+go sendEmail("user@test.com") // runs in background
+fmt.Println("Sent!")          // runs immediately, doesn't wait
+```
+_(Note: if `main()` finishes first, the program exits and kills background goroutines.)_
+
+### **Channels**
+A **channel** is a typed pipe that lets goroutines safely send/receive values and **sync up** without race conditions.
+- `ch <- val` = **send**
+- `<-ch` = **receive** (and **blocks** until data arrives — which also prevents `main()` from exiting early)
+```go
+ch := make(chan string) // create channel
+
+go func() {
+    ch <- "done!" // SEND into channel (blocks until someone receives)
+}()
+
+msg := <-ch // RECEIVE from channel (blocks until someone sends)
+fmt.Println(msg) // "done!"
+```
+
+![[Pasted image 20261209015936.png|638]]  ![[Pasted image 20261209015954.png|742]]
+
