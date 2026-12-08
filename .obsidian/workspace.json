@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "22f0b8a3723bd21b",
+        "id": "115f8c1d9be303ea",
         "type": "tabs",
         "children": [
           {
-            "id": "8db717e8a9c09daa",
+            "id": "e84338a4b1aa8cbb",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Notes/Golang/GOLANG.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "GOLANG"
+              "title": "New tab"
             }
           }
         ]
@@ -188,42 +184,45 @@
       "bases:Create new base": false
     }
   },
-  "active": "8db717e8a9c09daa",
+  "active": "e84338a4b1aa8cbb",
   "lastOpenFiles": [
-    "Notes/Golang/Images/Pasted image 20261209015954.png",
-    "Notes/Golang/Images/Pasted image 20261209015936.png",
-    "Pasted image 20261209015954.png",
-    "Pasted image 20261209015936.png",
-    "Notes/Sessions.md",
+    "README.md",
+    "Notes/Golang/Images/Pasted image 20261209044128.png",
+    "Notes/Golang/Images/Pasted image 20261209044159.png",
+    "Notes/Golang/Images/Pasted image 20261209043508.png",
+    "Notes/Golang/Images/Pasted image 20261209043209.png",
+    "Notes/Golang/Images/Pasted image 20261209041434.png",
+    "Notes/Golang/Images/Pasted image 20261209040622.png",
+    "Notes/Golang/Images/Pasted image 20261209034842.png",
+    "Notes/Golang/Images/Pasted image 20261209034759.png",
+    "Notes/Golang/Images/Pasted image 20261209034734.png",
+    "Notes/Golang/Images/Pasted image 20261209034638.png",
+    "Notes/Class 11th/Physics/Motion In A Straight Line.md",
+    "Notes/Class 11th/Maths/Sets.md",
+    "Notes/Class 11th/Chemistry/Chapter 1 Basic Concepts Of Chem.md",
+    "Notes/Golang/Images",
     "Notes/Golang/GOLANG.md",
-    "Notes/Golang/Images/Pasted image 20261208053407.png",
-    "Pasted image 20261208053407.png",
-    "Notes/Golang/Images/Pasted image 20261208044713.png",
-    "Notes/Golang/Images/Pasted image 20261208043854.png",
-    "Notes/Golang/Images/Pasted image 20261208042457.png",
-    "Notes/Golang/Images/Pasted image 20261208042159.png",
-    "Notes/Golang/Images/Pasted image 20261208041556.png",
+    "Notes/Website Yash/Website.md",
+    "Notes/Website Yash/Prompt.md",
+    "Notes/Website Yash/Images",
+    "Notes/Website Viswash/Website.md",
+    "Notes/Website Viswash/Master Prompt.md",
+    "Notes/Website Viswash/Images",
+    "Notes/Redis/Untitled.md",
+    "Notes/Redis/Images",
+    "Notes/Python/Python.md",
+    "Notes/Python/Images",
+    "Notes/Class 11th/Physics",
+    "Notes/Class 11th/Images",
+    "Notes/Class 11th/Maths",
+    "Notes/Class 11th/Chemistry",
+    "Notes/Website Yash",
+    "Notes/Todo.md",
+    "Notes/Sessions.md",
     "file:/home/ayaan/README.md",
     "Notes/Go_Map_Key_Types.md",
     "Notes/GO/GOLANG.md",
-    "Notes/Golang/Images",
-    "Notes/Golang",
-    "Notes/GO/Images",
-    "Notes/Class 11th/Physics/Motion In A Straight Line.md",
-    "Notes/GO",
-    "Notes/Class 11th/Maths/Sets.md",
-    "Notes/Class 11th/Chemistry/Chapter 1 Basic Concepts Of Chem.md",
-    "Notes/Class 11th/Images",
-    "Notes/Python/Images",
-    "Notes/Class 11th/Maths",
-    "Notes/Class 11th/Chemistry",
-    "Notes/Class 11th",
-    "Notes/Class 11th/Physics",
-    "Notes/Todo.md",
     "Notes/commands.md",
-    "Notes/RoadMap For Cyber....md",
-    "README.md",
-    "Notes/Python/Python.md",
-    "Notes/Redis/Untitled.md"
+    "Notes/RoadMap For Cyber....md"
   ]
 }
