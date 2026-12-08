@@ -1,5 +1,4 @@
 # For Revision- https://youtu.be/8uiZC0l4Ajw?si=iI62yRa1z77iFrUL
-
 # 1: String
 ### fmt.Println leave a line at the end, Printf formats the string means we can do operations like %v and %T and Print is raw
 ![[Pasted image 20261206045434.png|615]]         ![[Pasted image 20261206045540.png|293]]        ![[Pasted image 20261206045550.png|444]]
