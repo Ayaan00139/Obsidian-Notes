@@ -411,6 +411,7 @@ func writeData() {
 # **15: Generics:**
 - **Generics** let you write **one** function or struct that works with **multiple types** (instead of duplicating the same code for `int`, `string`, `float64`, etc.).
 - `[T any]` = **type parameter** (`T` is a placeholder for whatever type is passed in).
+- here T is just a variable name, we could name the type anything like `[MyType any]`
 ```go
 func splitSlice[T any](s []T) ([]T, []T) {
     mid := len(s) / 2
@@ -420,5 +421,34 @@ func splitSlice[T any](s []T) ([]T, []T) {
 a, b := splitSlice([]int{1, 2, 3, 4})       // T becomes int
 c, d := splitSlice([]string{"a", "b", "c"}) // T becomes string
 ```
-![[Pasted image 20261209044128.png|589]]            ![[Pasted image 20261209044159.png|575]]
+![[Pasted image 20261209044128.png|589]]     ![[Pasted image 20261209044159.png|575]]  ![[Pasted image 20261209051235.png]]
+
+## **Constraints:**
+- **`any`:** literally any type.
+- **`comparable`:** any type that supports `==` and `!=` (required for map keys).
+- **Custom union:** restrict to specific types:
+```go
+type Number interface {
+    int | float64
+}
+
+func add[T Number](a, b T) T {
+    return a + b
+}
+```
+![[Pasted image 20261209045647.png|481]]  ![[Pasted image 20261209045720.png|429]] ![[Pasted image 20261209050315.png|512]]
+
+## **Parametric Constraint:**
+- A **parametric constraint** is a **generic interface** (an interface that itself takes a type parameter `[T]`).
+- Useful when you want an interface whose methods work with **a specific generic type** (like a `store` that sells `book` or `toy`).
+```go
+type product interface {
+    Price() float64
+}
+
+// Parametric constraint: an interface that takes a type parameter [P product]
+type store[P product] interface {
+    Sell(P)
+}
+```
 

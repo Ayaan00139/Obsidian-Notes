@@ -11,10 +11,14 @@
             "id": "e84338a4b1aa8cbb",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Notes/Golang/GOLANG.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "GOLANG"
             }
           }
         ]
@@ -186,6 +190,10 @@
   },
   "active": "e84338a4b1aa8cbb",
   "lastOpenFiles": [
+    "Pasted image 20261209051235.png",
+    "Pasted image 20261209050315.png",
+    "Pasted image 20261209045720.png",
+    "Pasted image 20261209045647.png",
     "README.md",
     "Notes/Golang/Images/Pasted image 20261209044128.png",
     "Notes/Golang/Images/Pasted image 20261209044159.png",
@@ -194,9 +202,6 @@
     "Notes/Golang/Images/Pasted image 20261209041434.png",
     "Notes/Golang/Images/Pasted image 20261209040622.png",
     "Notes/Golang/Images/Pasted image 20261209034842.png",
-    "Notes/Golang/Images/Pasted image 20261209034759.png",
-    "Notes/Golang/Images/Pasted image 20261209034734.png",
-    "Notes/Golang/Images/Pasted image 20261209034638.png",
     "Notes/Class 11th/Physics/Motion In A Straight Line.md",
     "Notes/Class 11th/Maths/Sets.md",
     "Notes/Class 11th/Chemistry/Chapter 1 Basic Concepts Of Chem.md",
