@@ -11,3 +11,7 @@
 ## 2026-12-08
 - **Studied:** `~5.5h`
 - **What I did:** freeCodeCamp Go Basics (`3:40:00` → `5:30:00`) + Maps, Defer, Closures, Pointers, Local Devlopement
+
+## 2026-12-09
+- **Studied:** `~3.5h`
+- **What I did:** freeCodeCamp Go Basics (Ch 12–15: Packages, Concurrency, Mutexes, Generics) + RSS Aggregator setup
