@@ -14,4 +14,8 @@
 
 ## 2026-12-09
 - **Studied:** `~3.5h`
-- **What I did:** freeCodeCamp Go Basics (Ch 12–15: Packages, Concurrency, Mutexes, Generics) + RSS Aggregator setup
+- **What I did:** freeCodeCamp Go Basics (Ch 12–15: Packages, Concurrency, Mutexes, Generics) (`05:30:00` -> `07:27:00`) + RSS Aggregator setup
+
+## 2026-12-10
+- **Studied:** `~3h`
+- **What I did:** Codealong Advanced Go: Building Redis (`00:00` → `01:02:00` — Store, maps, TDD, error handling)
