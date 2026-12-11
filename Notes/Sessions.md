@@ -19,3 +19,7 @@
 ## 2026-12-10
 - **Studied:** `~3h`
 - **What I did:** Codealong Advanced Go: Building Redis (`00:00` → `01:02:00` — Store, maps, TDD, error handling)
+
+## 2026-12-11
+- **Studied:** `0h`
+- **What I did:** Nothing
