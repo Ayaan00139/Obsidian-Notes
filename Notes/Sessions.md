@@ -23,3 +23,7 @@
 ## 2026-12-11
 - **Studied:** `0h`
 - **What I did:** Nothing
+
+## 2026-12-11
+- **Studied:** `...`
+- **What I did:** ...
