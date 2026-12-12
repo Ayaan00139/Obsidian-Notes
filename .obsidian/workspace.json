@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Sessions.md",
+                "file": "Notes/Todo.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sessions"
+              "title": "Todo"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "\"[00:00](https://www.youtube.com/watch?v=Kb-sw00KJ10) Course Introduction [05:48](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=348s) Roadmap [05:53](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=353s) GitHub Repository [07:24](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=444s) What is DevOps & Why Developers Need It COMPLETE DOCKER MASTERCLASS [22:22](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=1342s) What is Docker & Why It Changed Development [44:13](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=2653s) Docker Concepts [52:04](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=3124s) Docker Registry [01:03:13](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=3793s) Docker Architecture [01:08:26](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=4106s) Install Docker (Windows, Mac, Linux) [01:18:24](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=4704s) Running Docker Images [01:26:45](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=5205s) Running Containers (Normal vs Detached vs Port Mapping) [01:43:29](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=6209s) Challenge: Run Docker Images [01:51:09](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=6669s) Fix \\\"Works on My Machine\\\" Problem [01:59:24](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=7164s&pp=0gcJCWMAwfN6Pr3D) Docker Container Lifecycle [02:09:14](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=7754s) Docker Image Tags & Versioning [02:16:16](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=8176s) Logs & Access Containers [02:36:18](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=9378s) Essential Docker Commands [02:49:54](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=10194s) Understanding Dockerfile [03:02:24](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=10944s) IDE Setup (VS Code / Tools) [03:06:59](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=11219s) Setup Project Locally [03:12:52](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=11572s) Containerize Python App [03:31:58](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=12718s) Containerize Node.js App [03:49:13](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=13753s) Containerize Spring Boot App [04:10:12](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=15012s) Level Up Your Journey 🚀 KUBERNETES MASTERCLASS (K8S) [04:19:26](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=15566s) What is Kubernetes & Why It Exists [04:36:30](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=16590s) History of Kubernetes [04:41:58](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=16918s) Kubernetes Architecture [04:51:29](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=17489s) Setup Kubernetes Cluster [05:05:53](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=18353s) Pods & Deployments [05:10:58](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=18658s) Pods & Deployments (Hands-On) [05:13:20](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=18800s) Kubernetes Services [05:19:48](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=19188s) Services Hands-On [05:23:54](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=19434s) Self-Healing with Replicas [05:30:23](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=19823s) Scaling Pods [05:33:53](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=20033s) Rolling Updates (Zero Downtime) [05:41:31](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=20491s) How Services Select Pods [05:47:21](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=20841s) Debugging Pods [05:50:28](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=21028s) YAML for Deployments & Services [06:08:46](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=22126s) ConfigMaps & Secrets [06:26:24](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=23184s) Challenge: Deploy App on Kubernetes [06:41:33](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=24093s&pp=0gcJCWMAwfN6Pr3D) Challenge: Deploy Microservices App CI/CD MASTERCLASS USING GITHUB ACTIONS [07:02:15](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=25335s) Before CI/CD [07:07:42](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=25662s) What is CI/CD [07:17:20](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=26240s) CI/CD Pipelines Explained [07:23:11](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=26591s) GitHub Actions [07:25:08](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=26708s) CI/CD Fundamentals [07:32:43](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=27163s) Create Your First Pipeline [07:51:18](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=28278s) GitHub Actions VS Code Extension [07:53:21](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=28401s) Create Second Pipeline [08:02:37](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=28957s&pp=0gcJCWMAwfN6Pr3D) Anatomy of CI Pipeline [08:08:54](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=29334s) Commands vs Actions [08:18:48](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=29928s) Environments, Secrets & Config [08:33:42](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=30822s) Inputs & Parameters [08:43:02](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=31382s) Job Dependencies & Flow [08:46:03](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=31563s&pp=0gcJCWMAwfN6Pr3D) Context Objects Explained [08:54:34](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=32074s) Build & Test Spring Boot App [09:31:38](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=34298s) Build & Test Node.js App [09:59:59](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=35999s&pp=0gcJCWMAwfN6Pr3D) Build & Test Python App [10:25:55](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=37555s) What is Continuous Deployment [10:29:25](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=37765s) CI/CD with Kubernetes [10:39:38](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=38378s) Create AWS EKS Cluster [10:42:52](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=38572s) Deploy to AWS EKS [11:03:11](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=39791s) Challenge: Deploy Node App to EKS [11:14:02](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=40442s) Challenge: Deploy Python App to EKS [11:20:20](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=40820s) Clean Up AWS Resources [11:21:55](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=40915s) Level Up Your Journey 🚀 [11:31:09](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=41469s) Full Stack AI DevOps + Projects [11:31:26](https://www.youtube.com/watch?v=Kb-sw00KJ10&t=41486s) Complete DevOps Roadmap\"",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -190,6 +190,9 @@
   },
   "active": "e84338a4b1aa8cbb",
   "lastOpenFiles": [
+    "Untitled.md",
+    "Notes/Todo.md",
+    "Notes/Sessions.md",
     "Notes/Golang/GOLANG.md",
     "Notes/Golang/Images/Pasted image 20261209051235.png",
     "Notes/Golang/Images/Pasted image 20261209050315.png",
@@ -221,8 +224,6 @@
     "Notes/Class 11th/Maths",
     "Notes/Class 11th/Chemistry",
     "Notes/Website Yash",
-    "Notes/Todo.md",
-    "Notes/Sessions.md",
     "file:/home/ayaan/README.md",
     "Notes/Go_Map_Key_Types.md",
     "Notes/GO/GOLANG.md",
