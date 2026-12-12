@@ -24,6 +24,6 @@
 - **Studied:** `0h`
 - **What I did:** Nothing
 
-## 2026-12-11
-- **Studied:** `...`
-- **What I did:** ...
+## 2026-12-12
+- **Studied:** `~5h`
+- **What I did:** Codealong Advanced Go: Building Redis (`01:02:00` → `01:56:00` — max capacity, TTL store, interfaces, logging middleware) + OmniSearch Windows/Linux release CI

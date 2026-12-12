@@ -16,7 +16,7 @@
 
 9. learn Golang (Dec 5 – Dec 25: max intensity Go + Class 11th; Dec 25 – Jan 15: lower intensity Go)
    - freeCodeCamp Go basics + backend project (guided project #1 — `dropped for now`)
-   - Build Redis from scratch in Go (Codealong Advanced Go — `01:02:00 / 04:15:00`)
+   - Build Redis from scratch in Go (Codealong Advanced Go — `01:56:00 / 04:15:00`)
    - Tiago Taquelim Go + Docker + K8s microservices cloud (guided project #2)
    - Build original Go/Cloud project (final centerpiece)
 
