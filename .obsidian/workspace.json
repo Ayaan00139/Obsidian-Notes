@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Todo.md",
+                "file": "Notes/Golang/GOLANG.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Todo"
+              "title": "GOLANG"
             }
           }
         ]
@@ -190,8 +190,8 @@
   },
   "active": "e84338a4b1aa8cbb",
   "lastOpenFiles": [
-    "Untitled.md",
     "Notes/Todo.md",
+    "Untitled.md",
     "Notes/Sessions.md",
     "Notes/Golang/GOLANG.md",
     "Notes/Golang/Images/Pasted image 20261209051235.png",

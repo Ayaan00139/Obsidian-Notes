@@ -23,15 +23,21 @@
 
 10. DSA & Go/Cloud Projects (Dec 25 – April)
     - Dec 25: Start DSA batch
-    - Jan 15 – April: Push Go + DSA + 11th finals + 11th→12th bridge course
+    - Jan 15 – April: Push Go + DSA + 11th finals
     - Complete 3 Go/Cloud projects (2 guided + 1 full-intensity original backend+cloud project)
     - Cybersecurity for Back End Developers – Full Course (https://youtu.be/aFfeYlz90vw)
+    
+    - March 20 – March 31 (10 days before 12th starts): 11th→12th Bridge Courses (NCERT Wallah)
+      - Physics: (https://www.youtube.com/watch?v=BJ0B20WNxSk)
+      - Chemistry: (https://www.youtube.com/live/c8VuUse2mvw)
+      - Maths: (https://www.youtube.com/watch?v=UAEyLA0tHcM)
 
 11. Class 12th (starts April)
     - High intensity Class 12th boards/prep
     - Low intensity DSA (1 problem/day)
 
 12. Post-12th (4–5 months before diploma)
+    - Prob Java TOOOO
     - ML course for AI Security
     - Red Team Cybersecurity course (with diploma)
 
