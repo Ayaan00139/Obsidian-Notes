@@ -89,6 +89,7 @@ if length := len(email); length < 1 {
 ![[Pasted image 20261206060342.png|588]]  ![[Pasted image 20261206061042.png|835]]
 
 # **4: Functions: This Is Basically Type Script But Better**
+## Example->
 ```go
 func add(x int, y int) int {
     return x + y
@@ -109,7 +110,8 @@ x, _ := getCoords() // ignores y
 - **Named return values + naked `return`**: hard to read in longer functions.
 ![[Pasted image 20261206064151.png|442]]
 
-# 5: **Structs: A custom data type that groups related fields (variables) together — _what something has_.**
+# 5: **Structs: A custom data type that groups related fields (variables) together — _what something has_.
+## Example->
 ```go
 type user struct {
     name string
@@ -119,14 +121,14 @@ u := user{name: "Ayaan", age: 17}
 ```
 ![[Pasted image 20261206065234.png|459]]  ![[Pasted image 20261206065255.png|490]] ![[Pasted image 20261206065537.png|461]]
 
-### Anonymous Structs: ==🔴Should Avoid==
+## Anonymous Structs: ==🔴Should Avoid==
 ![[Pasted image 20261206065644.png|642]]   ![[Pasted image 20261206065717.png|695]]
 
-### Embedded Structs: Basically Inheritance but not truly cause go is not a oop lang so its not the work but basically the same lvl of working
+## Embedded Structs: Basically Inheritance but not truly cause go is not a oop lang so its not the work but basically the same lvl of working
 - Promoted fields can be accessed directly (`t.name` instead of `t.car.name`).
 ![[Pasted image 20261206065846.png|701]]   ![[Pasted image 20261207001038.png|507]]
 
-### Methods Of Structs: func (r rect) area () int{} is how we create a method
+## Methods Of Structs: func (r rect) area () int{} is how we create a method
 ```go
 func (r rect) area() int {
     return r.width * r.height
@@ -155,13 +157,14 @@ A single struct can satisfy multiple interfaces at once — having extra methods
 ![[Pasted image 20261207015619.png|565]]     ![[Pasted image 20261207023526.png|814]] 
                  ![[Pasted image 20261207033937.png]]
 
-### Type Assertions:  
+## Type Assertions:  
 Unwraps an interface value back into its underlying concrete struct type at runtime so you can access struct-specific fields or handle a specific type differently.
 - Syntax: `val, ok := iface.(ConcreteType)` (`ok` is `true` if it matches, `false` if not).
 
 ![[Pasted image 20261207031344.png|592]]  ![[Pasted image 20261207031353.png|796]]
 
 # 7: **Error Handling:**
+## Example:
 Go has no `try/catch`. Errors are just **values** returned from functions using the built-in `error` interface (`Error() string`).
 
 - Functions return `(result, error)`.
@@ -176,7 +179,7 @@ if err != nil {
 ```
 ![[Pasted image 20261207040124.png|493]]   ![[Pasted image 20261207040336.png|856]]
 
-### Creating Our Own Error:
+## Creating Our Own Error:
 Since `error` is just an interface (`Error() string`), any struct with an `Error() string` method automatically satisfies `error` and can be returned as one.
 - Useful when you want to attach extra data (like `name`, status codes, etc.) to an error instead of just a plain string.
 - Second Image just uses the same interface thingy in simpler ways and just to return a string as a error......
@@ -184,12 +187,14 @@ Since `error` is just an interface (`Error() string`), any struct with an `Error
 ![[Pasted image 20261207050845.png]]   ![[Pasted image 20261207051207.png|557]]
 
 # 8: **Loops: For Loops In Go can omit any section, and every section is optional**
+## Example:
 - Standard `for`: `for i := 0; i < 5; i++ {}`
 - `while`-style: `for condition {}`
 - Infinite loop: `for {}`
 ![[Pasted image 20261207052750.png|415]] ![[Pasted image 20261207052822.png|528]]  ![[Pasted image 20261207052905.png|485]]
 
 # 9: **Slices**:
+## -->
 A dynamically-sized, flexible view into an underlying array — **unlike arrays, slices can grow and shrink at runtime**.
 - Arrays have a fixed size (`[3]int`), while slices have no fixed size (`[]int`).
 - Built on top of arrays under the hood.
@@ -204,7 +209,7 @@ grid := make([]int, n) // runtime size n
 ![[Pasted image 20261207061130.png|499]]   ![[Pasted image 20261207061207.png|494]]    ![[Pasted image 20261207054708.png|425]]
 ![[Pasted image 20261207064442.png|504]]
 
-### Variadic Function:                                                                                              Spread Operators:
+## Variadic Function:                                                                                  Spread Operators:
 - Variadic (`...int`) accepts any number of args as a slice; spread (`nums...`) unpacks a slice into args.
 ```go
 func sum(nums ...int) int { ... }
@@ -212,7 +217,7 @@ sum(mySlice...) // spread slice
 ```
 ![[Pasted image 20261207070045.png|605]]      ![[Pasted image 20261207070119.png|807]]
 
-### Append:                                                                                                                       Range: Like in python to iterate over value in a slice
+## Append:                                                                                                            Range: Like in python to iterate over value in a slice
 ```go
 for i, v := range nums {
     fmt.Println(i, v)
@@ -221,6 +226,7 @@ for i, v := range nums {
 ![[Pasted image 20261207070434.png|637]]     ![[Pasted image 20261207072252.png|603]]
 
 # 10: **Maps == Dicts**:
+## ->
 ```go
 ages := map[string]int{"Ayaan": 17}
 ages["Bob"] = 20
@@ -229,7 +235,7 @@ delete(ages, "Bob")
 ```
 ![[Pasted image 20261208005200.png|609]]     ![[Pasted image 20261208010632.png|609]]
 
-### **Mutations/Accessing Dicts**:
+## **Mutations/Accessing Dicts**:
 ![[Pasted image 20261208013425.png|414]]     
 
 ## ==🔴**IMPPPPPP**== :
@@ -239,11 +245,12 @@ delete(ages, "Bob")
 ![[Pasted image 20261208024447.png|483]]  ![[Pasted image 20261208024728.png|457]]   ![[Pasted image 20261208024913.png|492]]
 
 # **11: Advance Functions:**
+## -->
 - Functions are values in Go — you can pass them as arguments or return them.
 ![[Pasted image 20261208035947.png|559]]
 ![[Pasted image 20261208035638.png|556]]  ![[Pasted image 20261208035714.png|686]]
 
-### Defer:
+## Defer:
 - **`defer`** schedules a function call to run **right before the surrounding function returns** (even on early returns).
 - **Main use:** cleanup (`file.Close()`, `conn.Close()`, `mu.Unlock()`) right next to where you open it.
 - **Order:** **LIFO** (Last-In, First-Out) — last `defer` runs first.
@@ -253,7 +260,7 @@ defer f.Close() // runs right before function returns
 ```
  ![[Pasted image 20261208041556.png|575]]         ![[Pasted image 20261208041536.png|823]]
 
-### Closures:
+## Closures:
 - A **closure** is a function that **captures variables from its outer scope** (if it doesn't use any outer variables, it's just a normal function).
 - The **returned function** is the closure; the outer variable (`count` / `doc`) is the **captured variable** it keeps alive across calls.
 - Each call to the outer function creates a **separate** copy of that captured variable.
@@ -270,6 +277,7 @@ func counter() func() int {
 
 
 # 12: **Pointers**:
+## -->
 - **`*T`**: pointer type (holds memory address of a `T`). Zero value is `nil` (dereferencing `nil` panics).
 - **`&x`**: get address of `x`.
 - **`*p`**: dereference `p` (read/write the value at that address).
@@ -285,7 +293,7 @@ p := &x  // *int pointing to x
 
 
 # 13: **Go Routine:**
-#### **Full Flow**:
+## **Full Flow**:
 - Normally, Go runs line 1, waits for it to finish, then runs line 2. Put `go` in front of a function, and it runs **at the same time** in the background:
 - Now you have 2 things running at the same time. How does the background goroutine send a result back? Through a **channel**:
 	- `ch <-` = **put in**
@@ -364,9 +372,38 @@ for val := range ch {
 - **Write-only (`chan<- T`):** can **only send** (`ch <- val`) and `close(ch)`, cannot receive.
 ![[Pasted image 20261209034101.png|499]]  ![[Pasted image 20261209034638.png|458]] ![[Pasted image 20261209034842.png|454]]
 
+## **Wait Groups:**
+A counter used to wait for a collection of goroutines to finish before continuing (e.g., before `main()` exits).
+##### **The 3 Methods**
+- `wg.Add(n)` — Increments the counter by `n` (call **before** launching the goroutine).
+- `wg.Done()` — Decrements the counter by `1` (usually `defer wg.Done()` at the top of the goroutine).
+- `wg.Wait()` — Blocks until the counter hits `0`.
+##### Both images are same just the second one is the older version and the image 1 is newer version
+![[Pasted image 20261213065156.png|666]]  ![[Pasted image 20261213065211.png|527]]
 
+## **Data Race Bug:**
+Occurs when **two or more goroutines** access the **same memory location** concurrently, **at least one** of them is a **write**, and there is **no synchronization**.
+##### **Why It's Dangerous:**
+- **Silent corruption:** e.g., two goroutines do `count++` at the same time — both read `5`, both write `6`, so one increment is lost.
+- **Instant crash on maps:** Concurrent map read/write in Go panics with `fatal error: concurrent map read and map write`.
+##### **How to Fix It:**
+1. **`sync.Mutex` / `sync.RWMutex`:** Lock around shared state (e.g., inside `Store.Set` / `Store.Get`).
+2. **`sync/atomic`:** For simple counters (`atomic.AddInt64`).
+3. **Channels:** Share memory by communicating instead of communicating by sharing memory.
+
+
+
+
+### **How to Catch It**
+Run with Go's built-in race detector:
+```bash
+go run -race .
+
+go test -race ./...
+```
 
 # **14: Mutexes:**
+## -->
 - **Mutex** (Mutual Exclusion) = a **lock** so only **1 goroutine** can access/modify shared data at a time (prevents race conditions & map panics).
 - Always pair `mu.Lock()` with `defer mu.Unlock()` so it unlocks even if the function returns early.
 ```go
@@ -409,6 +446,7 @@ func writeData() {
 ![[Pasted image 20261209043508.png]]
 
 # **15: Generics:**
+## ->
 - **Generics** let you write **one** function or struct that works with **multiple types** (instead of duplicating the same code for `int`, `string`, `float64`, etc.).
 - `[T any]` = **type parameter** (`T` is a placeholder for whatever type is passed in).
 - here T is just a variable name, we could name the type anything like `[MyType any]`

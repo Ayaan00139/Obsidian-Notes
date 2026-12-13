@@ -27,3 +27,8 @@
 ## 2026-12-12
 - **Studied:** `~5h`
 - **What I did:** Codealong Advanced Go: Building Redis (`01:02:00` → `01:56:00` — max capacity, TTL store, interfaces, logging middleware) + OmniSearch Windows/Linux release CI
+
+
+## 2026-12-13
+- **Studied:** `~3.75h`
+- **What I did:** Codealong Advanced Go: Building Redis (`01:56:00` → `03:11:00` — MetricsMiddleware, pointers, cloning a store, goroutines, WaitGroups, race conditions)
