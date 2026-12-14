@@ -32,3 +32,7 @@
 ## 2026-12-13
 - **Studied:** `~3.75h`
 - **What I did:** Codealong Advanced Go: Building Redis (`01:56:00` → `03:11:00` — MetricsMiddleware, pointers, cloning a store, goroutines, WaitGroups, race conditions)
+
+## 2026-12-14
+- **Studied:** ~8h
+- **What I did:** Finished Codealong Advanced Go (`03:11:00` → `04:15:00` — Mutex, RWMutex, Channels, Context); unified `kv-store` + `ttl-store` into one `Store` with variadic TTL, added `Incr` + `-race` tests, and added AOF persistence (`appendonly.aof` + `ReadOnBoot`). Only TCP + RESP left.
