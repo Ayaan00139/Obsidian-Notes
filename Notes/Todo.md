@@ -16,8 +16,8 @@
 
 9. learn Golang (Dec 5 – Dec 25: max intensity Go + Class 11th; Dec 25 – Jan 15: lower intensity Go and DSA)
    - freeCodeCamp Go basics + backend project (guided project #1 — `dropped, basics completed `)
-   - Build Redis from scratch in Go (Codealong Advanced Go — `04:15:00 / 04:15:00` — video done, TCP + RESP left) ( HERE RIGHT NOW )
-   - Tiago Taquelim Go + Docker + K8s microservices cloud (guided project #2) (https://youtu.be/o8FZ_rN26oo?si=xn7sHqjOn6es1exd)
+   - Build Redis from scratch in Go (Codealong Advanced Go — `04:15:00 / 04:15:00` — **done**: store, AOF, CLI, TCP + RESP, background TTL cleanup, tests, README)
+   - Tiago Taquelim Go + Docker + K8s microservices cloud (guided project #2) (https://youtu.be/o8FZ_rN26oo?si=xn7sHqjOn6es1exd) ( HERE RIGHT NOW )
    - AWS + Terraform Full Course (https://www.youtube.com/watch?v=KmsfUenqK4w)
    - Docker + Kubernetes + GitHub Actions CI/CD + AWS EKS (https://www.youtube.com/watch?v=Kb-sw00KJ10)
    - Build original Go/Cloud project (final centerpiece)
