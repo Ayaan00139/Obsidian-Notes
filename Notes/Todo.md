@@ -15,8 +15,8 @@
 8. ~~Read C++ notes~~ (Done)
 
 9. learn Golang (Dec 5 – Dec 25: max intensity Go + Class 11th; Dec 25 – Jan 15: lower intensity Go and DSA)
-   - freeCodeCamp Go basics + backend project (guided project #1 — `dropped, basics completed `)
-   - Build Redis from scratch in Go (Codealong Advanced Go — `04:15:00 / 04:15:00` — **done**: store, AOF, CLI, TCP + RESP, background TTL cleanup, tests, README)
+   - ~~freeCodeCamp Go basics + backend project (guided project #1 — `dropped, basics completed `)~~
+   - ~~Build Redis from scratch in Go (Codealong Advanced Go — **done**: store, AOF, CLI, TCP + RESP, background TTL cleanup, tests, README)~~
    - Tiago Taquelim Go + Docker + K8s microservices cloud (guided project #2) (https://youtu.be/o8FZ_rN26oo?si=xn7sHqjOn6es1exd) ( HERE RIGHT NOW )
    - AWS + Terraform Full Course (https://www.youtube.com/watch?v=KmsfUenqK4w)
    - Docker + Kubernetes + GitHub Actions CI/CD + AWS EKS (https://www.youtube.com/watch?v=Kb-sw00KJ10)
@@ -36,12 +36,17 @@
 
 11. Class 12th (starts April)
     - High intensity Class 12th boards/prep
-    - Low intensity DSA (1 problem/day)
+    - Low intensity DSA (1-2 problem/day)
 
 12. Post-12th (4–5 months before diploma)
     - Prob Java TOOOO
     - ML course for AI Security
     - Red Team Cybersecurity course (with diploma)
+
+13. Projects During Diploma
+    - A OS Kernel...
+    - A Linux Home Lab
+    - Hack The Box
 
 
 
