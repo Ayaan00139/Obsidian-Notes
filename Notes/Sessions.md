@@ -39,3 +39,8 @@
 
 ## 2026-12-15
 - **miniredis (completed):** Built interactive CLI (`-mode=cli`) with session save/truncate, concurrent TCP server (`:6379`) + RESP parser (`redis-cli` compatible), background TTL cleanup goroutine, `REPORT` command, `-h` help flag, `README.md`, and `-race` tests (`cli_test.go`, `server_test.go`, `store_test.go`).
+
+
+## 2026-12-16
+- **Studied:** `~8h` (`00:42` → `08:43`)
+- **What I did:** `PayGrid` (Go Microservices Payments Course) — completed Episode 1 (Docker Compose with Postgres 17, Redis 8, NATS 2.11 JetStream; `cmd/wallet/main.go` with `/healthz`, `ReadHeaderTimeout`, graceful shutdown; GitHub `main` branch) and Episode 2 up to `1:02` (double-entry ledger design, `docker-entrypoint-initdb.d`, `golang-migrate`, `accounts` / `transactions` / `entries` schema, foreign key indexes, append-only ledger).

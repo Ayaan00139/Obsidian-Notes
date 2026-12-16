@@ -15,14 +15,14 @@
 8. ~~Read C++ notes~~ (Done)
 
 9. learn Golang (Dec 5 – Dec 25: max intensity Go + Class 11th; Dec 25 – Jan 15: lower intensity Go and DSA)
-   - ~~freeCodeCamp Go basics + backend project (guided project #1 — `dropped, basics completed `)~~
+   - ~~freeCodeCamp Go basics + backend project (guided project #1 — `done except project`)~~
    - ~~Build Redis from scratch in Go (Codealong Advanced Go — **done**: store, AOF, CLI, TCP + RESP, background TTL cleanup, tests, README)~~
-   - Tiago Taquelim Go + Docker + K8s microservices cloud (guided project #2) (https://youtu.be/o8FZ_rN26oo?si=xn7sHqjOn6es1exd) ( HERE RIGHT NOW )
+   - Go Microservices Full Course: Build a Payments System From Scratch (https://www.youtube.com/watch?v=AVy0hy4qSnQ) ( HERE RIGHT NOW )
    - AWS + Terraform Full Course (https://www.youtube.com/watch?v=KmsfUenqK4w)
    - Docker + Kubernetes + GitHub Actions CI/CD + AWS EKS (https://www.youtube.com/watch?v=Kb-sw00KJ10)
    - Build original Go/Cloud project (final centerpiece)
-   - Cybersecurity for Back End Developers – Full Course (https://youtu.be/aFfeYlz90vw)
    - Complete 3 Go/Cloud projects (2 guided + 1 full-intensity original backend+cloud project)
+   - Cybersecurity for Back End Developers – Full Course (https://youtu.be/aFfeYlz90vw)
 
 10. DSA & Go/Cloud Projects (Dec 25 – April)
     - Dec 25: Start DSA batch
