@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "723bdccdc38b5321",
+        "id": "b63ed29d54ad469b",
         "type": "tabs",
         "children": [
           {
-            "id": "b467e809530a1e8d",
+            "id": "86ab92dbc0cb00fd",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/PayGrid/Why.md",
+                "file": "Notes/PayGrid/How.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Why"
+              "title": "How"
             }
           }
         ]
@@ -188,24 +188,27 @@
       "bases:Create new base": false
     }
   },
-  "active": "b467e809530a1e8d",
+  "active": "86ab92dbc0cb00fd",
   "lastOpenFiles": [
-    "Notes/PayGrid/Images/Pasted image 20261216082305.png",
-    "Notes/PayGrid/Images/Pasted image 20261216082302.png",
-    "Notes/PayGrid/Images/Pasted image 20261216082255.png",
-    "Notes/PayGrid/Images/Pasted image 20261216082236.png",
-    "Notes/PayGrid/Images/Pasted image 20261216082233.png",
-    "Notes/PayGrid/Images/Pasted image 20261216081508.png",
-    "Notes/PayGrid/Images/Pasted image 20261216081448.png",
-    "Notes/PayGrid/Images/Pasted image 20261216081433.png",
-    "Notes/PayGrid/Images/Pasted image 20261216081417.png",
-    "Notes/PayGrid/Images/Pasted image 20261216081352.png",
-    "Notes/PayGrid/Images/Pasted image 20261216073524.png",
-    "Notes/PayGrid/Money.md",
-    "Notes/PayGrid/Why.md",
-    "Notes/PayGrid/Episodes.md",
-    "Notes/PayGrid/Postgres Schemas.md",
+    "Pasted image 20261217073259.png",
+    "Notes/PayGrid/Postgres.md",
     "Notes/PayGrid/PayGrid- Info About Backend.md",
+    "Notes/PayGrid/How.md",
+    "Notes/PayGrid/Episodes.md",
+    "Notes/PayGrid/Money.md",
+    "Notes/PayGrid/Services.md",
+    "Notes/PayGrid/Why.md",
+    "Pasted image 20261217070033.png",
+    "Pasted image 20261217065808.png",
+    "Pasted image 20261217065734.png",
+    "Pasted image 20261217065503.png",
+    "Pasted image 20261217062819.png",
+    "Pasted image 20261217062525.png",
+    "Pasted image 20261217054458.png",
+    "Pasted image 20261217054358.png",
+    "Pasted image 20261217054348.png",
+    "Pasted image 20261217054325.png",
+    "Notes/Sessions.md",
     "Notes/Redis/Untitled.md",
     "Notes/Golang/GOLANG.md",
     "Notes/PayGrid/Images",
@@ -220,7 +223,6 @@
     "Notes/Website Viswash/Master Prompt.md",
     "Notes/Website Viswash/Images",
     "Notes/Website Viswash",
-    "Notes/Sessions.md",
     "Notes/Class 11th/Physics/Motion In A Straight Line.md",
     "Notes/Class 11th/Maths/Sets.md",
     "Notes/Class 11th/Chemistry/Chapter 1 Basic Concepts Of Chem.md",

@@ -1,5 +1,6 @@
 # **Episode 1, Done:**
-![[Pasted image 20261216044242.png]]
+![[Pasted image 20261216044242.png|1065]]
 
-
+# **Episode 2, Done**
+![[Pasted image 20261217023621.png|1071]]
 

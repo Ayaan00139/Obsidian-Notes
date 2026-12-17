@@ -44,3 +44,8 @@
 ## 2026-12-16
 - **Studied:** `~8h` (`00:42` → `08:43`)
 - **What I did:** `PayGrid` (Go Microservices Payments Course) — completed Episode 1 (Docker Compose with Postgres 17, Redis 8, NATS 2.11 JetStream; `cmd/wallet/main.go` with `/healthz`, `ReadHeaderTimeout`, graceful shutdown; GitHub `main` branch) and Episode 2 up to `1:02` (double-entry ledger design, `docker-entrypoint-initdb.d`, `golang-migrate`, `accounts` / `transactions` / `entries` schema, foreign key indexes, append-only ledger).
+
+## 2026-12-17
+- **Time:** 00:00 – 07:33 (~7h, incl. break)
+- **Project:** PayGrid
+- **Progress:** Finished Ep 2 (double-entry ledger migration, `DEFERRABLE` triggers, derived balances) & Ep 3 up to `1:46` (`sqlc`, `pgxpool`, `Store`, cursor pagination).
