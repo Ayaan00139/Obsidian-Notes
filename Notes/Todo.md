@@ -48,6 +48,8 @@
     - A Linux Home Lab
     - Hack The Box
 
+14. Add 10–15s live WebSocket sync + Run GIF/recording to CodeSync README
+
 
 
 
