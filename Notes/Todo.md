@@ -18,6 +18,7 @@
    - ~~freeCodeCamp Go basics + backend project (guided project #1 — `done except project`)~~
    - ~~Build Redis from scratch in Go (Codealong Advanced Go — **done**: store, AOF, CLI, TCP + RESP, background TTL cleanup, tests, README)~~
    - Go Microservices Full Course: Build a Payments System From Scratch (https://www.youtube.com/watch?v=AVy0hy4qSnQ) ( HERE RIGHT NOW )
+   - Add 10–15s live WebSocket sync + Run GIF/recording to CodeSync README
    - AWS + Terraform Full Course (https://www.youtube.com/watch?v=KmsfUenqK4w)
    - Docker + Kubernetes + GitHub Actions CI/CD + AWS EKS (https://www.youtube.com/watch?v=Kb-sw00KJ10)
    - Build original Go/Cloud project (final centerpiece)
@@ -47,15 +48,6 @@
     - A OS Kernel...
     - A Linux Home Lab
     - Hack The Box
-
-14. Add 10–15s live WebSocket sync + Run GIF/recording to CodeSync README
-
-
-
-
-
-
-
-
-
-    
+    - Breaking My Own Utsav Hub (in cyber sec means hacking/ finding vunerablities) And then making a report about what broke and how to fix then repeat the process
+    - Container Sandbox in Go (after PayGrid): rootless mode, namespaces + chroot, seccomp allowlists, capability dropping, cgroups v2 limits, and tests in a VM proving escape/abuse attempts fail (never claim "safe for hostile code").
+    - LLM Guardrail Proxy (after PayGrid): eval & policy engine with public attack dataset, measured catch rate vs. false-positive rate, latency overhead, tool-permission limits, and documented bypasses (never claim "stops prompt injection").

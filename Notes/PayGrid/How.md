@@ -15,6 +15,5 @@
 ![[Pasted image 20261216081448.png|913]]
 ![[Pasted image 20261216081508.png|914]]
 
-# **"How Does an Atomic (all or nothing) Transaction Work?: "**
-
+# **How Does an Atomic (all or nothing) Transaction Work?: **
 ![[Pasted image 20261217073259.png|1027]]

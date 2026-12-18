@@ -49,3 +49,8 @@
 - **Time:** 00:00 – 07:33 (~7h, incl. break)
 - **Project:** PayGrid
 - **Progress:** Finished Ep 2 (double-entry ledger migration, `DEFERRABLE` triggers, derived balances) & Ep 3 up to `1:46` (`sqlc`, `pgxpool`, `Store`, cursor pagination).
+
+## 2026-12-18
+- **Time:** ~00:00 – 07:07 (~7h, incl. breaks)
+- **Project:** PayGrid + Portfolio fixes
+- **Progress:** Finished Ep 3 (`1:46` → `2:05:17`: `inTx`, `WithTx`, `PostTransaction`, deferred balance checks, integration tests in `store_test.go` — `make test` passing); fixed `miniredis` RESP length caps & reply types (`go test -race ./...` passing); added `UtsavHub` `ControllerUser.test.js` (`npm test` 5/5 passing).
