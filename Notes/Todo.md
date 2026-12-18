@@ -32,8 +32,8 @@
 
     - March 20 – March 31 (10 days before 12th starts): 11th→12th Bridge Courses (NCERT Wallah)
       - Physics: (https://www.youtube.com/watch?v=BJ0B20WNxSk)
-      - Chemistry: (https://www.youtube.com/live/c8VuUse2mvw)
-      - Maths: (https://www.youtube.com/watch?v=UAEyLA0tHcM)
+      - Chemistry: (https://www.youtube.com/live/d2_MUavVolo)
+      - Maths: (https://www.youtube.com/watch?v=27G3EoYcFeI)
 
 11. Class 12th (starts April)
     - High intensity Class 12th boards/prep
@@ -51,3 +51,4 @@
     - Breaking My Own Utsav Hub (in cyber sec means hacking/ finding vunerablities) And then making a report about what broke and how to fix then repeat the process
     - Container Sandbox in Go (after PayGrid): rootless mode, namespaces + chroot, seccomp allowlists, capability dropping, cgroups v2 limits, and tests in a VM proving escape/abuse attempts fail (never claim "safe for hostile code").
     - LLM Guardrail Proxy (after PayGrid): eval & policy engine with public attack dataset, measured catch rate vs. false-positive rate, latency overhead, tool-permission limits, and documented bypasses (never claim "stops prompt injection").
+    - Zero-Trust MCP Security Gateway (in Go, after PayGrid + Container Sandbox): JSON-RPC tool-call proxy with per-tool RBAC/allowlists, path-traversal & SSRF argument blocking, rate limiting, audit logging, and running untrusted MCP servers inside the rootless container sandbox.
