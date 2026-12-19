@@ -60,3 +60,7 @@
 - **Time:** ~00:00 – 06:41 (~6.5h, incl. side quests)
 - **Project:** PayGrid (Ep 4) + Portfolio / Setup
 - **Progress:** `PayGrid` Ep 4 up to `2:21` (`config` package: `Env`, `New`, `get`, `Invalid`, `Err`, `String`, `Required`, `OneOf`, generic `Parse`, `config_test.go`; `logging` package: `Options`, `New`, `shortTime`, `ParseLevel`, `With`, `contextHandler` + `WithAttrs`/`WithGroup`); built LinkedIn profile (About, Headline, CS50P cert, 6 Projects, 16 Skills, Education); updated GitHub `terminal.svg` + LinkedIn badge; rebuilt `metrolist-auto-pause.py` with `busctl` + Hyprland autostart.
+
+## 2026-12-20
+- **Studied:** `~40m` (skipped the 12 AM session)
+- **What I did:** PayGrid  Ep 4 up to `2:25`; skipped the planned 12 AM session.
