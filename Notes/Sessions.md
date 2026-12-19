@@ -54,3 +54,8 @@
 - **Time:** ~00:00 – 07:07 (~7h, incl. breaks)
 - **Project:** PayGrid + Portfolio fixes
 - **Progress:** Finished Ep 3 (`1:46` → `2:05:17`: `inTx`, `WithTx`, `PostTransaction`, deferred balance checks, integration tests in `store_test.go` — `make test` passing); fixed `miniredis` RESP length caps & reply types (`go test -race ./...` passing); added `UtsavHub` `ControllerUser.test.js` (`npm test` 5/5 passing).
+
+## 2026-12-19
+- **Time:** ~00:00 – 06:41 (~6.5h, incl. side quests)
+- **Project:** PayGrid (Ep 4) + Portfolio / Setup
+- **Progress:** `PayGrid` Ep 4 up to `2:21` (`config` package: `Env`, `New`, `get`, `Invalid`, `Err`, `String`, `Required`, `OneOf`, generic `Parse`, `config_test.go`; `logging` package: `Options`, `New`, `shortTime`, `ParseLevel`, `With`, `contextHandler` + `WithAttrs`/`WithGroup`); built LinkedIn profile (About, Headline, CS50P cert, 6 Projects, 16 Skills, Education); updated GitHub `terminal.svg` + LinkedIn badge; rebuilt `metrolist-auto-pause.py` with `busctl` + Hyprland autostart.
