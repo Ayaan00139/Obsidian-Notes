@@ -38,6 +38,7 @@
 - **What I did:** Finished Codealong Advanced Go (`03:11:00` → `04:15:00` — Mutex, RWMutex, Channels, Context); unified `kv-store` + `ttl-store` into one `Store` with variadic TTL, added `Incr` + `-race` tests, and added AOF persistence (`appendonly.aof` + `ReadOnBoot`). Only TCP + RESP left.
 
 ## 2026-12-15
+-  **Studied:** ~5h
 - **miniredis (completed):** Built interactive CLI (`-mode=cli`) with session save/truncate, concurrent TCP server (`:6379`) + RESP parser (`redis-cli` compatible), background TTL cleanup goroutine, `REPORT` command, `-h` help flag, `README.md`, and `-race` tests (`cli_test.go`, `server_test.go`, `store_test.go`).
 
 
