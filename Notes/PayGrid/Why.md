@@ -47,3 +47,24 @@ Cause->
 
 # **Why `bigint` for `entries.id` instead of `uuid`?**
 ![[Pasted image 20261217062819.png]]
+
+# ** Why inject `lookup` (`os.LookupEnv` vs. test map): **
+![[Pasted image 20261219033547.png|860]]
+
+# **Why collect `problems []string` instead of returning an error immediately?**
+![[Pasted image 20261219033609.png|867]]
+
+# **Why does `get()` call `strings.TrimSpace` and treat `""` as unset?**
+![[Pasted image 20261219033638.png|875]]
+
+# **Why is `Parse[T any]` a standalone generic function instead of a method?**
+![[Pasted image 20261219033659.png]]
+
+# **Why use `io.Writer` in `logging.New(w io.Writer, o Options)`**
+![[Pasted image 20261219062428.png]]
+
+# **Why use `logging.With(ctx, ...)` instead of `logger.With(...)` for `request_id`**
+![[Pasted image 20261219062451.png]]
+
+# **Why do `WithAttrs` and `WithGroup` exist on `contextHandler`?**
+![[Pasted image 20261219062520.png]]

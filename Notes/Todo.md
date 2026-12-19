@@ -19,6 +19,7 @@
    - ~~Build Redis from scratch in Go (Codealong Advanced Go — **done**: store, AOF, CLI, TCP + RESP, background TTL cleanup, tests, README)~~
    - Go Microservices Full Course: Build a Payments System From Scratch (https://www.youtube.com/watch?v=AVy0hy4qSnQ) ( HERE RIGHT NOW )
    - Add 10–15s live WebSocket sync + Run GIF/recording to CodeSync README
+   - Add our miniredis project to the world for honeypot yt-> https://youtu.be/NQJco54_Zq4 (1hr-2hr only)
    - AWS + Terraform Full Course (https://www.youtube.com/watch?v=KmsfUenqK4w)
    - Docker + Kubernetes + GitHub Actions CI/CD + AWS EKS (https://www.youtube.com/watch?v=Kb-sw00KJ10)
    - Build original Go/Cloud project (final centerpiece)

@@ -17,3 +17,18 @@
 
 # **How Does an Atomic (all or nothing) Transaction Work?: **
 ![[Pasted image 20261217073259.png|1027]]
+
+# **How Does The Middle-ware Chain Work? :**
+![[Pasted image 20261219014956.png|1054]]
+
+# **How Does ENV Config Work? :**
+![[Pasted image 20261219015137.png|956]]
+
+# **How does logging works in our project? :**
+![[Pasted image 20261219033418.png|1020]]
+
+# **How Do we Find Specific Logs? :**
+![[Pasted image 20261219043131.png|944]]
+
+# **How does `contextHandler` make `slog` print tags from `ctx`?**
+![[Pasted image 20261219062550.png|923]]
