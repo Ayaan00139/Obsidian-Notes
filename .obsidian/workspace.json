@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Sessions.md",
+                "file": "Notes/Todo.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sessions"
+              "title": "Todo"
             }
           }
         ]
@@ -190,6 +190,7 @@
   },
   "active": "d7b184b0212ba903",
   "lastOpenFiles": [
+    "Notes/Sessions.md",
     "Notes/PayGrid/How.md",
     "Pasted image 20261219062550.png",
     "Pasted image 20261219062548.png",
@@ -206,7 +207,6 @@
     "Notes/PayGrid/Episodes.md",
     "Notes/PayGrid/PayGrid- Info About Backend.md",
     "Notes/PayGrid/Money.md",
-    "Notes/Sessions.md",
     "Coffee.md",
     "Notes/PayGrid/Postgres.md",
     "Notes/PayGrid/Services.md",
