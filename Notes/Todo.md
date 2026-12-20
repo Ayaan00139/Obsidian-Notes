@@ -50,7 +50,7 @@ Low intensity DSA (1-2 problem/day)
 ### 3. Hack The Box
 ### 4. Breaking My Own Utsav Hub (in cyber sec means hacking/ finding vunerablities) And then making a report about what broke and how to fix then repeat the process
 
-### 5. Container Sandbox in Go : 
+### 5. Container Sandbox in Go = Build your own mini Docker: 
 **Qualities:** Rootless mode, namespaces + chroot, seccomp allowlists, capability dropping, cgroups v2 limits, and tests in a VM proving escape/abuse attempts fail (never claim "safe for hostile code").
 **The problem:** If you run someone else's sketchy code on your Arch machine, it can read your personal files, eat all your RAM, or crash your laptop.
 **What you build:** A small Go tool that traps a program inside a **locked fake room**:
