@@ -68,3 +68,28 @@ Cause->
 
 # **Why do `WithAttrs` and `WithGroup` exist on `contextHandler`?**
 ![[Pasted image 20261219062520.png]]
+
+# **Why load & validate `Config` at startup instead of calling `os.Getenv()` everywhere?**
+![[Pasted image 20261221085100.png|926]]
+
+# **Why `WriteJSON` marshals into `[]byte` first instead of `json.NewEncoder(w).Encode(v)`**
+![[Pasted image 20261221233357.png|968]]
+
+# **Why `DecodeJSON` takes `dst any` (a pointer) instead of creating the struct inside?**
+![[Pasted image 20261221233426.png|1033]]
+
+# **Why `ValidationError.Err()` returns an explicit untyped `nil` when empty?**
+![[Pasted image 20261221233506.png|1026]]
+
+# **Why wrap with `%w` instead of `%v` in `fmt.Errorf`?**
+![[Pasted image 20261221233528.png|1015]]
+
+# **Why `mux.HandleFunc("/", httpx.NotFound)` instead of `http.NotFound` — and why it kills `405`?**
+![[Pasted image 20261221233554.png|1013]]
+
+# **Why `ErrorLog: slog.NewLogLogger(...)` + one `logger` per `cmd/<service>/main.go`**
+![[Pasted image 20261221234249.png|1023]]
+![[Pasted image 20261221234224.png|1023]]
+
+
+

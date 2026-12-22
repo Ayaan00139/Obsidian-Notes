@@ -32,3 +32,16 @@
 
 # **How does `contextHandler` make `slog` print tags from `ctx`?**
 ![[Pasted image 20261219062550.png|923]]
+
+# **How Do Errors Work? :**
+![[Pasted image 20261221092029.png|1038]]
+
+## How `DecodeJSON` enforces strict input (`MaxBytesReader`, `DisallowUnknownFields`, `dec.Decode`(`&struct{}{}))`:
+![[Pasted image 20261221234426.png|1033]]
+
+# **How `AccessLog` spies on status codes (`statusRecorder` + `WriteHeader` + `Write`)**
+![[Pasted image 20261221234457.png|1022]]
+
+# **How `RequestID` + `AccessLog` + `Recover` work together in `httpx.Chain`**
+![[Pasted image 20261221234526.png|1024]]
+

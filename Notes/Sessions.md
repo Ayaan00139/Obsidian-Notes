@@ -64,3 +64,8 @@
 ## 2026-12-20
 - **Studied:** `~40m` (skipped the 12 AM session)
 - **What I did:** PayGrid  Ep 4 up to `2:25`; skipped the planned 12 AM session.
+
+## 2026-12-21
+- **Time:** 08:38 – 19:00 (incl. breaks) + 22:04 – 23:22 (~9.5h net, excl. 2h gym)
+- **Project:** PayGrid (Ep 4 completed)
+- **Progress:** Finished `PayGrid` Ep 4 (`2:25` → `2:55:15`): built `apperr`, `httpx` (`errors.go`, `json.go` `WriteJSON`/`DecodeJSON`, `requestid.go`, `middleware.go` `Chain`/`AccessLog`/`Recover`/`statusRecorder`), and full unit tests (`errors_test.go`, `json_test.go`, `middleware_test.go`); wired `cmd/wallet/main.go` + `wallet.go` (`loadConfig`, `httpx.Chain`, `ErrorLog`, `/readyz`, `httpx.NotFound`) and `Makefile` `run-wallet` target (`-ldflags` version); `make test` and `make run-wallet` passing. Also fixed router DNS/IPv6 issue and added `~/.config/hypr/scripts/toggle_discord_bind.py`.
