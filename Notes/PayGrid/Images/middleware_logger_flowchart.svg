@@ -1,0 +1,267 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1180" viewBox="0 0 1600 1180">
+  <defs>
+    <style>
+      .sans { font-family: "Adwaita Sans", sans-serif; }
+      .mono { font-family: "JetBrainsMono Nerd Font", monospace; }
+      .title { font-size: 28px; font-weight: 700; fill: #f8fafc; }
+      .subtitle { font-size: 15px; fill: #94a3b8; }
+      .sec-label { font-size: 13px; font-weight: 700; fill: #38bdf8; letter-spacing: 1.2px; }
+      .card-title { font-size: 17px; font-weight: 700; fill: #f8fafc; }
+      .card-sub { font-size: 12.5px; fill: #94a3b8; }
+      .body { font-size: 13px; fill: #cbd5e1; }
+      .code { font-size: 12px; fill: #7dd3fc; }
+      .warn { font-size: 12.5px; fill: #fcd34d; }
+      .err { font-size: 12.5px; fill: #fca5a5; }
+      .ok { font-size: 12.5px; fill: #86efac; }
+      .badge { font-size: 11.5px; font-weight: 700; }
+    </style>
+
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4ade80" />
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24" />
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f87171" />
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8" />
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1600" height="1180" fill="#0b1120" />
+
+  <!-- Header -->
+  <text x="40" y="50" class="sans title">PayGrid — HTTP Middleware Chain &amp; Context Logger Flowchart</text>
+  <text x="40" y="76" class="mono subtitle">cmd/wallet/main.go:  httpx.Chain(mux, httpx.RequestID, httpx.AccessLog(logger), httpx.Recover(logger))</text>
+  <line x1="40" y1="94" x2="1560" y2="94" stroke="#1e293b" stroke-width="2" />
+
+  <!-- ==================== SECTION 1: STARTUP WIRING ==================== -->
+  <text x="40" y="122" class="sans sec-label">PART 1 — STARTUP WIRING (RUNS ONCE WHEN SERVER BOOTS)</text>
+
+  <!-- Startup Card 1 -->
+  <rect x="40" y="136" width="465" height="128" rx="10" fill="#111c33" stroke="#334155" stroke-width="1.5" />
+  <rect x="54" y="148" width="90" height="22" rx="5" fill="#1e3a5f" />
+  <text x="99" y="163" text-anchor="middle" class="mono badge" fill="#7dd3fc">config.go</text>
+  <text x="156" y="165" class="sans card-title">1. Load Config &amp; Parse Level</text>
+  <text x="56" y="192" class="body sans">• Env vars are strings (e.g. LOG_LEVEL="debug")</text>
+  <text x="56" y="214" class="code mono">• logging.ParseLevel → l.UnmarshalText → slog.LevelDebug</text>
+  <text x="56" y="236" class="body sans">• APP_ENV sets default format: "text" (dev) or "json" (prod)</text>
+
+  <line x1="505" y1="200" x2="545" y2="200" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arrow-slate)" />
+
+  <!-- Startup Card 2 -->
+  <rect x="553" y="136" width="510" height="128" rx="10" fill="#111c33" stroke="#334155" stroke-width="1.5" />
+  <rect x="567" y="148" width="96" height="22" rx="5" fill="#1e3a5f" />
+  <text x="615" y="163" text-anchor="middle" class="mono badge" fill="#7dd3fc">logging.go</text>
+  <text x="675" y="165" class="sans card-title">2. Build Logger (logging.New)</text>
+  <text x="569" y="192" class="body sans">• Creates TextHandler(os.Stdout) + shorTime, or JSONHandler</text>
+  <text x="569" y="214" class="code mono">• Wraps in contextHandler{h}.With("service","wallet","version",...)</text>
+  <text x="569" y="236" class="warn sans">• WithAttrs/WithGroup re-wrap contextHandler so jacket stays on!</text>
+
+  <line x1="1063" y1="200" x2="1103" y2="200" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arrow-slate)" />
+
+  <!-- Startup Card 3 -->
+  <rect x="1111" y="136" width="449" height="128" rx="10" fill="#111c33" stroke="#334155" stroke-width="1.5" />
+  <rect x="1125" y="148" width="110" height="22" rx="5" fill="#1e3a5f" />
+  <text x="1180" y="163" text-anchor="middle" class="mono badge" fill="#7dd3fc">middleware.go</text>
+  <text x="1247" y="165" class="sans card-title">3. Wrap mux (httpx.Chain)</text>
+  <text x="1127" y="192" class="body sans">• Loops backwards (slices.Backward) like Russian dolls:</text>
+  <text x="1127" y="214" class="code mono">  RequestID( AccessLog( Recover( mux ) ) )</text>
+  <text x="1127" y="236" class="ok sans">• First in list = outermost (sees req first, finishes last)</text>
+
+  <!-- ==================== SECTION 2: PER-REQUEST FLOWCHART ==================== -->
+  <text x="40" y="302" class="sans sec-label">PART 2 — EVERY HTTP REQUEST (IN = BLUE →  |  OUT = GREEN / RED ←)</text>
+
+  <!-- Lane direction labels -->
+  <line x1="255" y1="335" x2="1325" y2="335" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="6,4" marker-end="url(#arrow-blue)" />
+  <rect x="650" y="320" width="300" height="26" rx="13" fill="#0c2a42" stroke="#38bdf8" stroke-width="1" />
+  <text x="800" y="337" text-anchor="middle" class="sans badge" fill="#7dd3fc">REQUEST IN: CLIENT → SERVER</text>
+
+  <!-- Column 1: Client -->
+  <rect x="40" y="362" width="215" height="350" rx="12" fill="#131c2e" stroke="#475569" stroke-width="1.8" />
+  <rect x="55" y="376" width="185" height="26" rx="6" fill="#1e293b" />
+  <text x="147" y="394" text-anchor="middle" class="sans card-title">Client</text>
+  <text x="147" y="422" text-anchor="middle" class="card-sub sans">curl / browser / service</text>
+  <line x1="56" y1="436" x2="239" y2="436" stroke="#334155" stroke-width="1" />
+  <text x="56" y="462" class="sans badge" fill="#38bdf8">SENDS REQUEST →</text>
+  <text x="56" y="485" class="code mono">GET /debug/panic</text>
+  <text x="56" y="505" class="code mono">X-Request-ID: pay-7</text>
+  <text x="56" y="527" class="card-sub sans">(or empty header)</text>
+  <line x1="56" y1="555" x2="239" y2="555" stroke="#334155" stroke-width="1" />
+  <text x="56" y="582" class="sans badge" fill="#4ade80">← GETS RESPONSE</text>
+  <text x="56" y="606" class="ok mono">HTTP 200 / 404 / 500</text>
+  <text x="56" y="628" class="ok mono">X-Request-ID: pay-7</text>
+  <text x="56" y="650" class="body sans">Always JSON body</text>
+  <text x="56" y="670" class="body sans">(errors include</text>
+  <text x="56" y="688" class="body sans">request_id too!)</text>
+
+  <!-- Arrow Client <-> RequestID -->
+  <line x1="255" y1="465" x2="289" y2="465" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrow-blue)" />
+  <line x1="294" y1="620" x2="260" y2="620" stroke="#4ade80" stroke-width="2.5" marker-end="url(#arrow-green)" />
+
+  <!-- Column 2: Layer 1 RequestID -->
+  <rect x="295" y="362" width="285" height="350" rx="12" fill="#0f2338" stroke="#38bdf8" stroke-width="1.8" />
+  <rect x="310" y="376" width="255" height="26" rx="6" fill="#164e63" />
+  <text x="437" y="394" text-anchor="middle" class="sans card-title">Layer 1: RequestID</text>
+  <text x="437" y="422" text-anchor="middle" class="mono card-sub">httpx/requestid.go</text>
+  <line x1="311" y1="436" x2="564" y2="436" stroke="#1e3a5f" stroke-width="1" />
+  <text x="311" y="458" class="sans badge" fill="#38bdf8">1. VALIDATE OR GENERATE</text>
+  <text x="311" y="479" class="body sans">• Checks validRequestID (1..64,</text>
+  <text x="319" y="497" class="body sans">[a-zA-Z0-9_-] → blocks log injection)</text>
+  <text x="311" y="517" class="body sans">• Missing/bad? rand.Text()</text>
+  <text x="311" y="544" class="sans badge" fill="#38bdf8">2. PUT ID IN 3 PLACES</text>
+  <text x="311" y="566" class="code mono">① ctx (requestIDKey{})</text>
+  <text x="323" y="584" class="card-sub sans">→ RequestIDFrom(ctx) for handlers</text>
+  <text x="311" y="605" class="code mono">② logging.With(ctx, id)</text>
+  <text x="323" y="623" class="card-sub sans">→ contextHandler reads for logs</text>
+  <text x="311" y="644" class="code mono">③ w.Header().Set(..., id)</text>
+  <text x="311" y="676" class="sans badge" fill="#7dd3fc">3. FORWARD WITH NEW CTX</text>
+  <text x="311" y="696" class="code mono">next.ServeHTTP(w, r.WithContext(ctx))</text>
+
+  <!-- Arrow RequestID <-> AccessLog -->
+  <line x1="580" y1="465" x2="614" y2="465" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrow-blue)" />
+  <line x1="619" y1="620" x2="585" y2="620" stroke="#4ade80" stroke-width="2.5" marker-end="url(#arrow-green)" />
+
+  <!-- Column 3: Layer 2 AccessLog -->
+  <rect x="620" y="362" width="320" height="350" rx="12" fill="#172036" stroke="#a78bfa" stroke-width="1.8" />
+  <rect x="635" y="376" width="290" height="26" rx="6" fill="#3b2667" />
+  <text x="780" y="394" text-anchor="middle" class="sans card-title">Layer 2: AccessLog + Spy</text>
+  <text x="780" y="422" text-anchor="middle" class="mono card-sub">httpx/middleware.go</text>
+  <line x1="636" y1="436" x2="924" y2="436" stroke="#2e2454" stroke-width="1" />
+  <text x="636" y="458" class="sans badge" fill="#c4b5fd">BEFORE (IN): SETUP SPY</text>
+  <text x="636" y="479" class="code mono">start := time.Now()</text>
+  <text x="636" y="499" class="code mono">rec := &amp;statusRecorder{w}</text>
+  <text x="636" y="519" class="body sans">• Why? Real w is write-only!</text>
+  <text x="636" y="537" class="body sans">• rec spies on WriteHeader &amp; Write</text>
+  <text x="636" y="558" class="code mono">next.ServeHTTP(rec, r)  // pauses</text>
+  <line x1="636" y1="572" x2="924" y2="572" stroke="#2e2454" stroke-width="1" />
+  <text x="636" y="594" class="sans badge" fill="#4ade80">AFTER (OUT): LOG SUMMARY</text>
+  <text x="636" y="615" class="body sans">• If rec.status == 0 → 200 OK</text>
+  <text x="636" y="635" class="body sans">• status &gt;= 500 → ERROR, else INFO</text>
+  <text x="636" y="657" class="code mono">logger.LogAttrs(r.Context(), ...)</text>
+  <text x="636" y="677" class="ok sans">• logs method, path, status,</text>
+  <text x="644" y="695" class="ok sans">duration, bytes (+ request_id!)</text>
+
+  <!-- Arrow AccessLog <-> Recover -->
+  <line x1="940" y1="465" x2="974" y2="465" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrow-blue)" />
+  <line x1="979" y1="620" x2="945" y2="620" stroke="#4ade80" stroke-width="2.5" marker-end="url(#arrow-green)" />
+
+  <!-- Column 4: Layer 3 Recover -->
+  <rect x="980" y="362" width="275" height="350" rx="12" fill="#241726" stroke="#f87171" stroke-width="1.8" />
+  <rect x="995" y="376" width="245" height="26" rx="6" fill="#5c1d24" />
+  <text x="1117" y="394" text-anchor="middle" class="sans card-title">Layer 3: Recover</text>
+  <text x="1117" y="422" text-anchor="middle" class="mono card-sub">httpx/json.go (L93-116)</text>
+  <line x1="996" y1="436" x2="1239" y2="436" stroke="#4c1d24" stroke-width="1" />
+  <text x="996" y="458" class="sans badge" fill="#fca5a5">BEFORE (IN): ARM TRAP</text>
+  <text x="996" y="479" class="code mono">defer func() { v := recover() }</text>
+  <text x="996" y="500" class="code mono">next.ServeHTTP(rec, r)</text>
+  <line x1="996" y1="520" x2="1239" y2="520" stroke="#4c1d24" stroke-width="1" />
+  <text x="996" y="544" class="sans badge" fill="#4ade80">NO PANIC:</text>
+  <text x="1076" y="544" class="body sans">does nothing, passes</text>
+  <text x="996" y="564" class="body sans">response straight out to rec.</text>
+  <text x="996" y="594" class="sans badge" fill="#f87171">IF PANIC (CRASH CAUGHT!):</text>
+  <text x="996" y="616" class="body sans">• Re-panics ErrAbortHandler</text>
+  <text x="996" y="636" class="err mono">• logger.ErrorContext(r.Context(),</text>
+  <text x="1008" y="654" class="err mono">"panic recovered", stack)</text>
+  <text x="996" y="675" class="err mono">• writeError(rec, r, 500, ...)</text>
+  <text x="996" y="695" class="warn sans">  → AccessLog catches 500 too!</text>
+
+  <!-- Arrow Recover <-> mux -->
+  <line x1="1255" y1="465" x2="1289" y2="465" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrow-blue)" />
+  <line x1="1294" y1="620" x2="1260" y2="620" stroke="#4ade80" stroke-width="2.5" marker-end="url(#arrow-green)" />
+
+  <!-- Column 5: Layer 4 mux -->
+  <rect x="1295" y="362" width="265" height="350" rx="12" fill="#132620" stroke="#4ade80" stroke-width="1.8" />
+  <rect x="1310" y="376" width="235" height="26" rx="6" fill="#14532d" />
+  <text x="1427" y="394" text-anchor="middle" class="sans card-title">Layer 4: mux / Routes</text>
+  <text x="1427" y="422" text-anchor="middle" class="mono card-sub">cmd/wallet/main.go</text>
+  <line x1="1311" y1="436" x2="1544" y2="436" stroke="#1e462d" stroke-width="1" />
+  <text x="1311" y="462" class="ok mono">GET /healthz</text>
+  <text x="1323" y="481" class="body sans">→ 200 {"status":"ok"}</text>
+  <text x="1311" y="511" class="ok mono">GET /readyz</text>
+  <text x="1323" y="530" class="body sans">→ pool.Ping(ctx) (200/503)</text>
+  <text x="1311" y="560" class="warn mono">/ (catch-all)</text>
+  <text x="1323" y="579" class="body sans">→ httpx.NotFound (404 JSON)</text>
+  <text x="1323" y="597" class="card-sub sans">(wrong method also gets 404)</text>
+  <line x1="1311" y1="622" x2="1544" y2="622" stroke="#1e462d" stroke-width="1" />
+  <text x="1311" y="646" class="sans badge" fill="#86efac">WRITES VIA rec</text>
+  <text x="1311" y="667" class="body sans">Handler thinks rec is real w:</text>
+  <text x="1311" y="688" class="code mono">rec.WriteHeader(code)</text>
+  <text x="1311" y="704" class="code mono">rec.Write(jsonBytes)</text>
+
+  <!-- Bottom return lane label -->
+  <line x1="1325" y1="742" x2="255" y2="742" stroke="#4ade80" stroke-width="2.5" stroke-dasharray="6,4" marker-end="url(#arrow-green)" />
+  <rect x="335" y="727" width="350" height="26" rx="13" fill="#0d2f1f" stroke="#4ade80" stroke-width="1" />
+  <text x="510" y="744" text-anchor="middle" class="sans badge" fill="#86efac">RESPONSE OUT: UNWINDS BACK TO CLIENT</text>
+
+  <!-- Arrows down from AccessLog & Recover to Logger Section -->
+  <line x1="780" y1="712" x2="780" y2="775" stroke="#fbbf24" stroke-width="2.2" />
+  <line x1="1117" y1="712" x2="1117" y2="775" stroke="#f87171" stroke-width="2.2" />
+  <line x1="1117" y1="775" x2="220" y2="775" stroke="#fbbf24" stroke-width="2.2" />
+  <line x1="220" y1="775" x2="220" y2="824" stroke="#fbbf24" stroke-width="2.2" marker-end="url(#arrow-amber)" />
+  <rect x="750" y="762" width="390" height="22" rx="11" fill="#2d200a" stroke="#fbbf24" stroke-width="1" />
+  <text x="945" y="777" text-anchor="middle" class="mono badge" fill="#fcd34d">Both call logger.*Context(r.Context(), ...)</text>
+
+  <!-- ==================== SECTION 3: HOW LOGGER ACTUALLY PRINTS ==================== -->
+  <text x="40" y="814" class="sans sec-label">PART 3 — UNDER THE HOOD: HOW slog + contextHandler PRINT TO os.Stdout</text>
+
+  <!-- Logger Step 1 -->
+  <rect x="40" y="832" width="300" height="175" rx="10" fill="#111c33" stroke="#fbbf24" stroke-width="1.5" />
+  <text x="58" y="858" class="sans card-title">1. Front Desk (*slog.Logger)</text>
+  <text x="58" y="884" class="code mono">logger.LogAttrs(r.Context(), ...)</text>
+  <text x="58" y="904" class="code mono">logger.ErrorContext(ctx, ...)</text>
+  <text x="58" y="932" class="body sans">• Builds slog.Record r with:</text>
+  <text x="66" y="952" class="body sans">  time, level, msg, status, bytes</text>
+  <text x="58" y="978" class="warn sans">• Note: logger.Info() passes empty</text>
+  <text x="66" y="996" class="warn sans">  ctx → NO request_id printed!</text>
+
+  <line x1="340" y1="920" x2="378" y2="920" stroke="#fbbf24" stroke-width="2.5" marker-end="url(#arrow-amber)" />
+
+  <!-- Logger Step 2 -->
+  <rect x="386" y="832" width="388" height="175" rx="10" fill="#111c33" stroke="#38bdf8" stroke-width="1.5" />
+  <text x="404" y="858" class="sans card-title">2. contextHandler.Handle(ctx, r)</text>
+  <text x="404" y="882" class="mono card-sub">internal/platform/logging/context.go</text>
+  <text x="404" y="908" class="body sans">• Intercepts Handle before printer!</text>
+  <text x="404" y="930" class="code mono">attrs, ok := ctx.Value(attrsKey{}).([]slog.Attr)</text>
+  <text x="404" y="952" class="body sans">• Opens ctx backpack, grabs request_id</text>
+  <text x="404" y="974" class="code mono">r.AddAttrs(attrs...)  // tapes onto r</text>
+  <text x="404" y="995" class="code mono">return h.Handler.Handle(ctx, r)</text>
+
+  <line x1="774" y1="920" x2="806" y2="920" stroke="#4ade80" stroke-width="2.5" marker-end="url(#arrow-green)" />
+
+  <!-- Logger Step 3 -->
+  <rect x="814" y="832" width="312" height="175" rx="10" fill="#111c33" stroke="#4ade80" stroke-width="1.5" />
+  <text x="829" y="858" class="sans card-title">3. Embedded Real Printer</text>
+  <text x="829" y="882" class="mono card-sub">TextHandler / JSONHandler</text>
+  <text x="829" y="908" class="body sans">• Doesn't know what ctx is</text>
+  <text x="829" y="930" class="body sans">• Already holds os.Stdout (w)</text>
+  <text x="829" y="952" class="ok sans">• Formats EVERYTHING on r</text>
+  <text x="837" y="970" class="ok sans">(service, version, msg, request_id)</text>
+  <text x="829" y="993" class="ok sans">• Writes directly to screen, returns nil</text>
+
+  <line x1="1126" y1="920" x2="1162" y2="920" stroke="#4ade80" stroke-width="2.5" marker-end="url(#arrow-green)" />
+
+  <!-- Logger Step 4: Output Example -->
+  <rect x="1170" y="832" width="390" height="175" rx="10" fill="#090e1a" stroke="#475569" stroke-width="1.5" />
+  <text x="1188" y="858" class="sans card-title">4. Real Output (/debug/panic)</text>
+  <text x="1188" y="882" class="sans badge" fill="#fca5a5">STDOUT (from Recover):</text>
+  <text x="1188" y="900" class="err mono">level=ERROR msg="panic recovered"</text>
+  <text x="1188" y="916" class="err mono">service=wallet stack="..." request_id=pay-7</text>
+  <text x="1188" y="940" class="sans badge" fill="#fca5a5">STDOUT (from AccessLog):</text>
+  <text x="1188" y="958" class="err mono">level=ERROR msg=request method=GET</text>
+  <text x="1188" y="974" class="err mono">path=/debug/panic status=500 bytes=106</text>
+  <text x="1188" y="990" class="ok mono">request_id=pay-7   &lt;-- SAME ID!</text>
+
+  <!-- Bottom Cheat Sheet Strip -->
+  <rect x="40" y="1032" width="1520" height="118" rx="10" fill="#111c33" stroke="#334155" stroke-width="1.5" />
+  <text x="60" y="1060" class="sans card-title">Golden Rules to Remember</text>
+  <text x="60" y="1086" class="body sans"><tspan class="ok mono">1.</tspan> <tspan font-weight="700" fill="#f8fafc">logging does NOT auto-log requests</tspan> — <tspan class="code mono">AccessLog</tspan> middleware sits in front of every route and explicitly calls <tspan class="code mono">logger.LogAttrs</tspan>.</text>
+  <text x="60" y="1110" class="body sans"><tspan class="ok mono">2.</tspan> <tspan font-weight="700" fill="#f8fafc">Order matters:</tspan> <tspan class="code mono">RequestID</tspan> must wrap <tspan class="code mono">AccessLog</tspan> (so logs get <tspan class="code mono">request_id</tspan>); <tspan class="code mono">AccessLog</tspan> must wrap <tspan class="code mono">Recover</tspan> (so <tspan class="code mono">rec</tspan> catches Recover's <tspan class="code mono">500</tspan>).</text>
+  <text x="60" y="1134" class="body sans"><tspan class="ok mono">3.</tspan> <tspan font-weight="700" fill="#f8fafc">Handle(ctx, r)</tspan> returns <tspan class="code mono">error</tspan> (not log text) — the embedded <tspan class="code mono">h.Handler</tspan> already writes straight to <tspan class="code mono">os.Stdout</tspan>.</text>
+</svg>

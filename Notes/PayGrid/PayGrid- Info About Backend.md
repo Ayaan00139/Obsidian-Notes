@@ -17,6 +17,10 @@
 ![[Pasted image 20261216034624.png|601]]
 
 
+# **Middlewares (full cheat sheet):**
+![[middleware_logger_flowchart.svg|748]]
+
+
 
 
 
