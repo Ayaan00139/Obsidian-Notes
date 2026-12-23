@@ -74,3 +74,8 @@
 - **Time:** 16:35 – 18:37 & 22:00 – 01:00 (~5h, breaks not subtracted)
 - **Project:** PayGrid (Ep 4 revision)
 - **Progress:** Revised `PayGrid` Ep 4 and started ep 5 (video watched up to `3:05`).
+
+## 2026-12-23
+- **Time:** 15:00 – 18:53 (~2h 34m net, breaks subtracted)
+- **Project:** PayGrid (Ep 5)
+- **Progress:** Fixed and ran the `000002` wallets migration (partial unique indexes, CHECK constraint, settlement seed, index swap); started the wallet `Service` layer and fixed the `Wallet` lookup condition (`err == nil`).
