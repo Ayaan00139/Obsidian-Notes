@@ -71,6 +71,6 @@
 - **Progress:** Finished `PayGrid` Ep 4 (`2:25` → `2:55:15`): built `apperr`, `httpx` (`errors.go`, `json.go` `WriteJSON`/`DecodeJSON`, `requestid.go`, `middleware.go` `Chain`/`AccessLog`/`Recover`/`statusRecorder`), and full unit tests (`errors_test.go`, `json_test.go`, `middleware_test.go`); wired `cmd/wallet/main.go` + `wallet.go` (`loadConfig`, `httpx.Chain`, `ErrorLog`, `/readyz`, `httpx.NotFound`) and `Makefile` `run-wallet` target (`-ldflags` version); `make test` and `make run-wallet` passing. Also fixed router DNS/IPv6 issue and added `~/.config/hypr/scripts/toggle_discord_bind.py`.
 
 ## 2026-12-22
-- **Time:** 16:35 – 18:37 (~2h, breaks not subtracted)
+- **Time:** 16:35 – 18:37 & 22:00 – 01:00 (~5h, breaks not subtracted)
 - **Project:** PayGrid (Ep 4 revision)
-- **Progress:** Revised `PayGrid` Ep 4; MCQ quiz 5/10 first try (weak: execution order in `middleware.go`, `%w` vs `%v`).
+- **Progress:** Revised `PayGrid` Ep 4 and started ep 5 (video watched up to `3:05`).

@@ -20,6 +20,12 @@
 # **Middlewares (full cheat sheet):**
 ![[middleware_logger_flowchart.svg|748]]
 
+# **Layers:**
+![[Pasted image 20261223000523.png|1007]]
+
+# **Wallet API:**
+![[Pasted image 20261223000319.png|1000]]
+
 
 
 
