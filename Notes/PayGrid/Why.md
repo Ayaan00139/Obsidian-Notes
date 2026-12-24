@@ -111,3 +111,6 @@ Cause->
 
 # **Why fetch limit+1 entries? :**
 ![[Pasted image 20261224164308.png]]
+
+# **Why split Handler and Service? :**
+![[Pasted image 20261224174804.png|965]]

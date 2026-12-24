@@ -79,3 +79,8 @@
 - **Time:** 15:00 – 18:53 & 23:05 – 01:30 (~4h 30m net, breaks subtracted)
 - **Project:** PayGrid (Ep 5)
 - **Progress:** Fixed and ran the `000002` wallets migration (partial unique indexes, CHECK constraint, settlement seed, index swap); started the wallet `Service` layer and fixed the `Wallet` lookup condition (`err == nil`). Night: started `Deposit`, covered request data vs `ctx`, `%v` vs `%w` for error status, keyset pagination (video watched up to `3:20`).
+
+## 2026-12-24
+- **Time:** 16:11 – 18:43, ~23:30 – 00:00 & 02:45 – 04:17 (~4h 30m net, breaks subtracted)
+- **Project:** PayGrid (Ep 5 completed)
+- **Progress:** Finished `PayGrid` Ep 5 (`3:20` → `3:38:59`): wallet HTTP handlers (`Register`, `HandlerFunc`, `walletID`, `limit+1` cursor pagination), fixed the `sqlc.yaml` `timestamptz` override typo, tested create / deposit / balance / entries in Postman, and wrote the handler tests (fixed the pagination check placed inside the loop; passing) and committed. Doubts cleared: why a `Store` layer, deferred balance trigger, `q` vs `s.q` in a transaction, JWT ownership check.

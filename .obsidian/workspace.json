@@ -27,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/PayGrid/Why.md",
+                "file": "Notes/Sessions.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -35,7 +35,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Why"
+              "title": "Sessions"
             }
           }
         ],
@@ -208,6 +208,10 @@
   },
   "active": "275caa5910f90952",
   "lastOpenFiles": [
+    "Notes/PayGrid/How.md",
+    "Notes/PayGrid/Why.md",
+    "Pasted image 20261224174804.png",
+    "Pasted image 20261224174724.png",
     "Notes/PayGrid/Images/Pasted image 20261224164308.png",
     "Notes/PayGrid/Images/Pasted image 20261224163119.png",
     "Notes/PayGrid/Images/Pasted image 20261224000222.png",
@@ -216,13 +220,8 @@
     "Notes/PayGrid/Images/Pasted image 20261223232637.png",
     "Notes/PayGrid/Images/Pasted image 20261223232557.png",
     "Notes/PayGrid/Images/Pasted image 20261223232518.png",
-    "Notes/PayGrid/Images/Pasted image 20261223232133.png",
-    "Notes/PayGrid/Images/Pasted image 20261223231943.png",
-    "Notes/PayGrid/Images/Pasted image 20261223231914.png",
     "Untitled.md",
-    "Notes/PayGrid/Why.md",
     "Notes/Sessions.md",
-    "Notes/PayGrid/How.md",
     "Notes/Todo.md",
     "Notes/Golang/GOLANG.md",
     "Notes/PayGrid/PayGrid- Info About Backend.md",

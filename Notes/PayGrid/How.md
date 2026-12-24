@@ -55,3 +55,10 @@
 # **HOW IS "ONE WALLET PER OWNER PER CURRENCY" ENFORCED?:**
 ![[Pasted image 20261223232518.png|1091]]
 
+# **How does a handler return errors? :**
+![[Pasted image 20261224174724.png|1087]]
+
+
+
+
+
