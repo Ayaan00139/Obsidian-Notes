@@ -27,12 +27,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Sessions.md",
+                "file": "Notes/PayGrid/Why.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Sessions"
+              "title": "Why"
             }
           }
         ],
@@ -205,25 +208,27 @@
   },
   "active": "275caa5910f90952",
   "lastOpenFiles": [
+    "Notes/PayGrid/Images/Pasted image 20261224164308.png",
+    "Notes/PayGrid/Images/Pasted image 20261224163119.png",
+    "Notes/PayGrid/Images/Pasted image 20261224000222.png",
+    "Notes/PayGrid/Images/Pasted image 20261223232725.png",
+    "Notes/PayGrid/Images/Pasted image 20261223232701.png",
+    "Notes/PayGrid/Images/Pasted image 20261223232637.png",
+    "Notes/PayGrid/Images/Pasted image 20261223232557.png",
+    "Notes/PayGrid/Images/Pasted image 20261223232518.png",
+    "Notes/PayGrid/Images/Pasted image 20261223232133.png",
+    "Notes/PayGrid/Images/Pasted image 20261223231943.png",
+    "Notes/PayGrid/Images/Pasted image 20261223231914.png",
+    "Untitled.md",
+    "Notes/PayGrid/Why.md",
+    "Notes/Sessions.md",
+    "Notes/PayGrid/How.md",
     "Notes/Todo.md",
     "Notes/Golang/GOLANG.md",
     "Notes/PayGrid/PayGrid- Info About Backend.md",
     "Notes/PayGrid/Money.md",
-    "Pasted image 20261223001222.png",
-    "Pasted image 20261223000951.png",
-    "Pasted image 20261223000523.png",
-    "Pasted image 20261223000319.png",
     "Notes/PayGrid/Postgres.md",
-    "Notes/PayGrid/How.md",
     "Notes/PayGrid/Episodes.md",
-    "Notes/PayGrid/Images/middleware_logger_flowchart.svg",
-    "middleware_logger_flowchart.svg",
-    "Pasted image 20261222181453.png",
-    "Pasted image 20261221234526.png",
-    "Pasted image 20261221234457.png",
-    "Pasted image 20261221234426.png",
-    "Notes/PayGrid/Why.md",
-    "Notes/Sessions.md",
     "Coffee.md",
     "Notes/PayGrid/Services.md",
     "Notes/Redis/Untitled.md",
@@ -248,7 +253,6 @@
     "Notes/Class 11th/Physics",
     "file:/home/ayaan/README.md",
     "Notes/Go_Map_Key_Types.md",
-    "Notes/GO/GOLANG.md",
-    "Notes/commands.md"
+    "Notes/GO/GOLANG.md"
   ]
 }

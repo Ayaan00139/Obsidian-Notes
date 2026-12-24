@@ -45,3 +45,13 @@
 # **How `RequestID` + `AccessLog` + `Recover` work together in `httpx.Chain`**
 ![[Pasted image 20261221234526.png|1024]]
 
+# **How does request data received from client reach the body? :**
+![[Pasted image 20261223231943.png|1058]]
+
+
+# **HOW DOES "make migrate-up" PICK WHAT TO RUN? :**
+![[Pasted image 20261223232133.png|1078]]
+
+# **HOW IS "ONE WALLET PER OWNER PER CURRENCY" ENFORCED?:**
+![[Pasted image 20261223232518.png|1091]]
+

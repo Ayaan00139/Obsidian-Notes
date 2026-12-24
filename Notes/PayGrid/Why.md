@@ -91,5 +91,23 @@ Cause->
 ![[Pasted image 20261221234249.png|1023]]
 ![[Pasted image 20261221234224.png|1023]]
 
+# **WHY DOES A SYSTEM ACCOUNT RETURN "WALLET NOT FOUND"?:**
+![[Pasted image 20261223232557.png|1052]]
 
+# **WHY CHECK ((kind = 'wallet') = (owner_id IS NOT NULL))? :**
+![[Pasted image 20261223232637.png|1059]]
 
+# **WHY SWAP THE INDEX FOR (account_id, id)? :**
+![[Pasted image 20261223232701.png|1093]]
+
+# **WHY "ON CONFLICT ... DO NOTHING" IN THE SEED? :**
+![[Pasted image 20261223232725.png|1082]]
+
+# **Why keyset pagination instead of OFFSET? : **
+![[Pasted image 20261224000222.png|1010]]
+
+# **Why a Store layer when sqlc already generates the functions? :**
+![[Pasted image 20261224163119.png|1017]]
+
+# **Why fetch limit+1 entries? :**
+![[Pasted image 20261224164308.png]]
