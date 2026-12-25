@@ -84,3 +84,8 @@
 - **Time:** 16:11 – 18:43, ~23:30 – 00:00 & 02:45 – 04:17 (~4h 30m net, breaks subtracted)
 - **Project:** PayGrid (Ep 5 completed)
 - **Progress:** Finished `PayGrid` Ep 5 (`3:20` → `3:38:59`): wallet HTTP handlers (`Register`, `HandlerFunc`, `walletID`, `limit+1` cursor pagination), fixed the `sqlc.yaml` `timestamptz` override typo, tested create / deposit / balance / entries in Postman, and wrote the handler tests (fixed the pagination check placed inside the loop; passing) and committed. Doubts cleared: why a `Store` layer, deferred balance trigger, `q` vs `s.q` in a transaction, JWT ownership check.
+
+## 2026-12-26
+- **Time:** 03:01 – 04:16 (~1h 15m)
+- **Project:** PayGrid (Ep 5 exercise)
+- **Progress:** Built `GET /v1/wallets?owner_id=` without hints (service, store, handler, route), verified it in Postman, added `TestListWallets` (`make test` passing), committed and pushed. Ep 6 not started yet (begins at `3:41:13`).
